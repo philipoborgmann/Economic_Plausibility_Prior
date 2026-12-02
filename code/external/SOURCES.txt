@@ -1,0 +1,4 @@
+https://github.com/chenandrewy/flex-mining.git ffc5c5318013b44ed43e80a2182e4cd51fb0b1c9 2026-11-19
+https://github.com/chenandrewy/high-throughput-ap.git 0b229e94e6583326a5675eefc3064b10cff0920b 2025-06-02
+https://github.com/LinyingLyu/ChronoGPT.git 2c3bc01ddaf409a6c69932fe6a1b6aaf64d54fb0 2025-11-26
+https://github.com/DjoFE2021/Point-In-Time-LLM.git f915ee0b165933d2e464e80c85e981942576588c 2026-10-01

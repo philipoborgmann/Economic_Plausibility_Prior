@@ -1,0 +1,19 @@
+Idee 6: Ökonomische Plausibilität als Prior für Renditeprädiktoren
+Stand 26 November 2026
+
+18 kuratierte Literaturtitel; 0 PDF-Volltexte lokal.
+Die Bibliografie unterscheidet Journalartikel und Working Papers sowie die geprüfte Fassung. Veröffentlichungsjahr und Jahr einer Fassung können abweichen. Downloads waren aus der Arbeitsumgebung technisch gesperrt; die Einordnung beruht auf Abstracts, Abstractseiten und Auszügen. Die Lesetiefe je Titel steht in Literaturverzeichnis.csv (Spalte Status).
+
+Alle Titel sind mit _Zugang.txt markiert, da kein Volltext gespeichert ist. .url-Dateien verweisen auf Originalquellen und sind keine Volltexte. Literaturverzeichnis.csv enthält Quellen und Lesetiefe; .bib und .ris dienen dem Literaturimport.
+
+Empfohlene erste Lesereihenfolge: Chen2025 → ChenDim2025 → NovyMarx2026 → He2025 → HeInstruct2025 → Kelly2026 → Gao2026
+
+Daten- und Modellquellen (Format und Inhalt noch nicht geprüft):
+- Datenseite Andrew Chen (Returns of 30,000 Data Mined Accounting Strategies; Theorieklassifikation von 200 Prädiktoren): https://sites.google.com/site/chenandrewy/
+- Code flex-mining (Chen, Lopez-Lira, Zimmermann): https://github.com/chenandrewy/flex-mining
+- Code High-Throughput Asset Pricing (Chen, Dim): https://github.com/chenandrewy/high-throughput-ap
+- Open Source Asset Pricing (publizierte Prädiktoren und Dokumentation): https://www.openassetpricing.com/
+- ChronoGPT auf Hugging Face (Beispielversion 2023): https://huggingface.co/manelalab/chrono-gpt-v1-20231231
+- Point-in-Time-Modelle von Kelly, Malamud, Schwab und Xu: laut NBER Working Paper 35247 auf Hugging Face; Link im Paper prüfen.
+
+Die Auswahl deckt die im Outline verwendete Kern-, Methoden- und Konkurrenzliteratur ab. Sie erhebt keinen Anspruch auf eine vollständige systematische Übersicht des gesamten Forschungsfeldes.

@@ -1,0 +1,3 @@
+Source: https://github.com/OpenSourceAP/CrossSection (SignalDoc.csv)
+Commit: 9f053398c4995651d822e90d81526d0644c6f3e5 2026-10-27
+Copied: 2026-11-29

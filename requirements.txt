@@ -1,0 +1,11 @@
+# CPU build of torch (Linux): pip install torch --index-url https://download.pytorch.org/whl/cpu
+# (or the CUDA build if the server has a GPU)
+torch>=2.4
+tiktoken
+huggingface_hub
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+openpyxl

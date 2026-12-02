@@ -1,0 +1,9 @@
+He, S.; Lv, L.; Manela, A.; Wu, J. (2025). Instruction Tuning Chronologically Consistent Language Models. arXiv 2510.11677 (Fassung v1 unter dem Titel „Chronologically Consistent Generative AI“)
+
+Kein PDF-Volltext lokal gespeichert. Downloads waren aus der Arbeitsumgebung technisch gesperrt; die Abwesenheit beweist keine generelle Nichtverfügbarkeit.
+
+Primärquelle: https://arxiv.org/abs/2510.11677
+Recherche: 26 November 2026
+Lesetiefe in der Recherche: Abstract und Auszüge
+
+Für den methodischen Detailabgleich ist der Volltext noch zu beschaffen. Eine Quellenverknüpfung ersetzt keinen Volltext.

@@ -1,0 +1,26 @@
+{
+  "tau": 1999,
+  "seed": 20261130,
+  "n_rand": 500,
+  "n_smoke": 10,
+  "min_months": 120,
+  "inputs": {
+    "data/raw/osap/SignalDoc.csv": "0ceb11020c2138c2477b732948beaac2e67ccaad8428753e3a79af2bb5ea0178",
+    "out/signal_labels.csv": "0fc7be31824184c35a6709f256a7e8ec2b7e62f62a34a74cbd6129c52e3349db",
+    "out/insample_stats_EW_tau1999.csv": "8849287e6d2cd2ea3dd19424ecf216f244407bbf6b789a079b9cc4ec0a9e883a",
+    "data/raw/flex-mining_DataInput/Yan-Zheng-Compustat-Vars.xlsx": "fb44abfb9cf7e9fac40d9559703bc48949e89a44ed115716176d5ad18b126475",
+    "data/gate1/pub_to_clz_mapping.csv": "99d5fdd05000963ceac33d2497d538ac4a174f87bd152e447f98a804f277e1c4"
+  },
+  "n_rel": 100,
+  "allow_unverified": false,
+  "removed_from_random_groups_because_mapped": [],
+  "output_sha256": "574afd01ba6be8bcea79266de01b1bd24286d10b56d8728c13596a9e3c2417f2",
+  "counts": {
+    "RAND": 500,
+    "PUB_POST": 164,
+    "REL": 100,
+    "PUB_PRE": 48,
+    "PLACEBO_PRE": 36,
+    "SMOKE": 10
+  }
+}

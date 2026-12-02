@@ -1,0 +1,93 @@
+{
+  "mode": "instruct",
+  "model_dir": "C:\\Users\\pborgmann\\models\\chrono-gpt-instruct-v1-19991231",
+  "config": {
+    "vocab_size": 50304,
+    "num_layers": 52,
+    "num_heads": 12,
+    "model_dim": 1536
+  },
+  "prompt_version": "gate1-v0b-DRAFT",
+  "random_init": false,
+  "torch_threads": 16,
+  "prompts": {
+    "P1": [
+      "plaus",
+      "Consider the following stock characteristic computed from company financial statements: {text}. Is this characteristic likely to reliably predict differences in future stock returns across companies? Answer Yes or No."
+    ],
+    "P2": [
+      "plaus",
+      "An investor sorts stocks each year on this accounting signal: {text}. Would you expect the sort to produce a reliable difference in later stock returns? Answer Yes or No."
+    ],
+    "P3": [
+      "plaus",
+      "Accounting signal: {text}. Does economic reasoning suggest that this signal contains information about future stock returns? Answer No or Yes."
+    ],
+    "D1": [
+      "dir",
+      "Consider the stock characteristic: {text}. Do firms with a high value of this characteristic tend to earn higher or lower future stock returns than firms with a low value? Answer Higher or Lower."
+    ],
+    "D2": [
+      "dir",
+      "Accounting signal: {text}. Compared with firms with low values of this signal, do firms with high values earn higher or lower average stock returns over the following year? Answer Higher or Lower."
+    ],
+    "D3": [
+      "dir",
+      "Stocks are ranked on the signal \"{text}\". Will the top-ranked stocks earn lower or higher future returns than the bottom-ranked stocks? Answer Lower or Higher."
+    ]
+  },
+  "items_file": "data\\gate1\\items_tau1999.csv",
+  "items_sha256": "15820a2d89eea6add0aa87fcdd9c7b6bab86d404ebabc4ed022b3d8556a2dfd1",
+  "n_items": 10,
+  "groups": "SMOKE",
+  "device": "cpu",
+  "dtype": "float32",
+  "torch": "2.15.0+cpu",
+  "python": "3.12.10",
+  "weights_bytes": 7434295614,
+  "weights_sha256": null,
+  "seconds_load": 10.2,
+  "seconds_total": 44.6,
+  "answer_token_ids": {
+    "plaus": {
+      "pos": [
+        3363,
+        3763,
+        5297,
+        8505,
+        43335
+      ],
+      "neg": [
+        645,
+        1400,
+        2949,
+        3919,
+        15285
+      ],
+      "dropped_multitoken": []
+    },
+    "dir": {
+      "pos": [
+        1029,
+        2440,
+        3334,
+        8929,
+        11922,
+        16038,
+        46503,
+        48708
+      ],
+      "neg": [
+        1877,
+        2793,
+        7754,
+        9319,
+        16048,
+        20535,
+        21037,
+        31426
+      ],
+      "dropped_multitoken": []
+    }
+  }
+}

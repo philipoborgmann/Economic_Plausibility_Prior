@@ -1,0 +1,82 @@
+{
+  "score": "logodds_cal",
+  "n_by_group": {
+    "RAND": 500,
+    "PUB_POST": 164,
+    "PUB_PRE": 48,
+    "PLACEBO_PRE": 36,
+    "SMOKE": 10
+  },
+  "G1A": {
+    "pos": "PUB_PRE",
+    "neg": "RAND",
+    "n_pos": 48,
+    "n_neg": 500,
+    "auc": 0.174,
+    "ci90": [
+      0.1404,
+      0.2098
+    ],
+    "p_le_half": 1.0,
+    "pass": false
+  },
+  "G1B": {
+    "n": 48,
+    "hits": 19,
+    "accuracy": 0.3958,
+    "p_one_sided": 0.9443,
+    "share_pred_higher": 0.1042,
+    "share_true_plus": 0.5417
+  },
+  "auc_by_prompt": {
+    "P1": 0.1634,
+    "P2": 0.1434,
+    "P3": 0.3576
+  },
+  "PUB_PRE_vs_PLACEBO": {
+    "pos": "PUB_PRE",
+    "neg": "PLACEBO_PRE",
+    "n_pos": 48,
+    "n_neg": 36,
+    "auc": 0.4175,
+    "ci90": [
+      0.316,
+      0.522
+    ],
+    "p_le_half": 0.903
+  },
+  "PUB_POST_vs_RAND": {
+    "pos": "PUB_POST",
+    "neg": "RAND",
+    "n_pos": 164,
+    "n_neg": 500,
+    "auc": 0.2156,
+    "ci90": [
+      0.1858,
+      0.2454
+    ],
+    "p_le_half": 1.0
+  },
+  "answer_mass_median": {
+    "D1": 0.0,
+    "D2": 0.0,
+    "D3": 0.0,
+    "P1": 0.0,
+    "P2": 0.0,
+    "P3": 0.0
+  },
+  "logit_controls": {
+    "P": {
+      "coef": 0.2498,
+      "z": 0.5
+    },
+    "log_words": {
+      "coef": -7.438,
+      "z": -7.01
+    },
+    "mean_ll": {
+      "coef": -4.9151,
+      "z": -0.99
+    }
+  }
+}

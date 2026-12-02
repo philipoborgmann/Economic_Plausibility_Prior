@@ -1,0 +1,40 @@
+Gate 0 report, tau = 1999
+  DataMinedSignalList.csv: 0.8 MB, sha256 37290d932f229693
+  DataMinedLongShortReturnsEW.csv: 606.6 MB, sha256 e93a253a4712797f
+  DataMinedLongShortReturnsVW.csv: 605.1 MB, sha256 675fab183b68a375
+
+[1] SignalList: 29,315 rows; columns ['signalid', 'signal_form', 'v1', 'v2']
+  by signal_form:
+signal_form
+diff(v1)/lag(v2)    15730
+v1/v2               13585
+  Yan-Zheng label table: 242 acronyms
+  distinct variables used: 242; unmapped: 0 (0.0%)
+  strategies fully labelled: 29,315 of 29,315 (100.0%)
+
+[2] EW: 16,941,504 rows, 29,314 signals, months 195107-202212
+  ret: median |ret| 1.4124  (if ~0.01 -> decimals; if ~1 -> percent)
+  signals in returns but not in list: 0; in list but no returns: 1
+  months before 196307 (excluded from in-sample): 867,984 rows
+  in-sample 196307-199912: 28,681 signals with data, 26,574 with >= 120 months
+  |t| quantiles (in-sample): {0.5: 1.33, 0.9: 4.07, 0.99: 6.92}; share |t|>2: 35.1%
+
+[2] VW: 16,941,358 rows, 29,314 signals, months 195107-202212
+  ret: median |ret| 1.7947  (if ~0.01 -> decimals; if ~1 -> percent)
+  signals in returns but not in list: 0; in list but no returns: 1
+  months before 196307 (excluded from in-sample): 867,982 rows
+  in-sample 196307-199912: 28,681 signals with data, 26,574 with >= 120 months
+  |t| quantiles (in-sample): {0.5: 0.79, 0.9: 2.03, 0.99: 3.43}; share |t|>2: 10.3%
+
+[3] SignalsTheoryChecked: 212 predictors; published <= 1999: 48
+  by theory (<= tau):
+theory
+mispricing    31
+agnostic      14
+risk           3
+  has LongDescription: 100%
+  OSAP Cat.Signal counts: {'Predictor': 212, 'Placebo': 114, 'Drop': 5}
+  OSAP SignalDoc: 212 rows; columns ['Acronym', 'Cat.Signal', 'Predictability in OP', 'Signal Rep Quality', 'Authors', 'Year', 'LongDescription', 'Journal', 'Cat.Form', 'Cat.Data', 'Cat.Economic', 'SampleStartYear', 'SampleEndYear', 'Acronym2', 'Evidence Summary']
+  OSAP predictors with Year <= 1999: 48
+
+[Gate 0 label criterion] PASS

@@ -1,0 +1,3 @@
+Source: https://github.com/chenandrewy/flex-mining/tree/main/code/DataInput
+Commit: ffc5c5318013b44ed43e80a2182e4cd51fb0b1c9 (2026-11-19)
+Copied: 2026-11-28

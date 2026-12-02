@@ -1,0 +1,18 @@
+# Large or licensed inputs: fetched on each machine, never committed
+data/raw/clz_drive/
+data/raw/*.zip
+data/raw/chrono-gpt-*/
+models/
+code/external/*/
+*.pdf
+*.bin
+*.safetensors
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini

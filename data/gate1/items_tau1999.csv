@@ -1,0 +1,859 @@
+item_id,group,source,text,known_sign,year,signalid,signal_form,osap_match,n_words
+osap_AbnormalAccruals,PUB_POST,OSAP,Abnormal Accruals,-1.0,2001.0,,,,2
+osap_Accruals,PUB_PRE,OSAP,Accruals,-1.0,1996.0,,,,1
+osap_AccrualsBM,PUB_POST,OSAP,Book-to-market and accruals,1.0,2004.0,,,,3
+osap_Activism1,PUB_POST,OSAP,Takeover vulnerability,1.0,2005.0,,,,2
+osap_AM,PUB_PRE,OSAP,Total assets to market,1.0,1992.0,,,,4
+osap_AnalystRevision,PUB_PRE,OSAP,EPS forecast revision,1.0,1984.0,,,,3
+osap_AnnouncementReturn,PUB_PRE,OSAP,Earnings announcement return,1.0,1996.0,,,,3
+osap_AssetGrowth,PUB_POST,OSAP,Asset growth,-1.0,2008.0,,,,2
+osap_BetaLiquidityPS,PUB_POST,OSAP,Pastor-Stambaugh liquidity beta,1.0,2003.0,,,,3
+osap_BetaTailRisk,PUB_POST,OSAP,Tail risk beta,1.0,2014.0,,,,3
+osap_betaVIX,PUB_POST,OSAP,Systematic volatility,-1.0,2006.0,,,,2
+osap_BM,PUB_PRE,OSAP,"Book to market, original (Stattman 1980)",1.0,1980.0,,,,6
+osap_BMdec,PUB_PRE,OSAP,Book to market using December ME,1.0,1992.0,,,,6
+osap_BookLeverage,PUB_PRE,OSAP,Book leverage (annual),-1.0,1992.0,,,,3
+osap_BPEBM,PUB_POST,OSAP,Leverage component of BM,-1.0,2007.0,,,,4
+osap_Cash,PUB_POST,OSAP,Cash to assets,1.0,2012.0,,,,3
+osap_CashProd,PUB_POST,OSAP,Cash Productivity,-1.0,2009.0,,,,2
+osap_CBOperProf,PUB_POST,OSAP,Cash-based operating profitability,1.0,2016.0,,,,3
+osap_CF,PUB_PRE,OSAP,Cash flow to market,1.0,1994.0,,,,4
+osap_cfp,PUB_POST,OSAP,Operating Cash flows to price,1.0,2004.0,,,,5
+osap_ChangeInRecommendation,PUB_POST,OSAP,Change in recommendation,1.0,2004.0,,,,3
+osap_ChAssetTurnover,PUB_POST,OSAP,Change in Asset Turnover,1.0,2008.0,,,,4
+osap_ChEQ,PUB_POST,OSAP,Growth in book equity,-1.0,2010.0,,,,4
+osap_ChForecastAccrual,PUB_POST,OSAP,Change in Forecast and Accrual,1.0,2004.0,,,,5
+osap_ChInv,PUB_POST,OSAP,Inventory Growth,-1.0,2002.0,,,,2
+osap_ChInvIA,PUB_PRE,OSAP,Change in capital inv (ind adj),-1.0,1998.0,,,,6
+osap_ChNAnalyst,PUB_POST,OSAP,Decline in Analyst Coverage,-1.0,2008.0,,,,4
+osap_ChNNCOA,PUB_POST,OSAP,Change in Net Noncurrent Op Assets,-1.0,2008.0,,,,6
+osap_ChNWC,PUB_POST,OSAP,Change in Net Working Capital,-1.0,2008.0,,,,5
+osap_ChTax,PUB_POST,OSAP,Change in Taxes,1.0,2011.0,,,,3
+osap_CitationsRD,PUB_POST,OSAP,Citations to RD expenses,1.0,2013.0,,,,4
+osap_CompEquIss,PUB_POST,OSAP,Composite equity issuance,-1.0,2006.0,,,,3
+osap_CompositeDebtIssuance,PUB_POST,OSAP,Composite debt issuance,-1.0,2008.0,,,,3
+osap_ConvDebt,PUB_POST,OSAP,Convertible debt indicator,-1.0,2016.0,,,,3
+osap_CoskewACX,PUB_POST,OSAP,Coskewness using daily returns,-1.0,2006.0,,,,4
+osap_CPVolSpread,PUB_POST,OSAP,Call minus Put Vol,1.0,2009.0,,,,4
+osap_dVolCall,PUB_POST,OSAP,Change in call vol,1.0,2014.0,,,,4
+osap_dVolPut,PUB_POST,OSAP,Change in put vol,-1.0,2014.0,,,,4
+osap_dCPVolSpread,PUB_POST,OSAP,Change in put vol minus change in call vol,-1.0,2014.0,,,,9
+osap_CredRatDG,PUB_POST,OSAP,Credit Rating Downgrade,-1.0,2001.0,,,,3
+osap_CustomerMomentum,PUB_POST,OSAP,Customer momentum,1.0,2008.0,,,,2
+osap_DelBreadth,PUB_POST,OSAP,Breadth of ownership,1.0,2002.0,,,,3
+osap_DelCOA,PUB_POST,OSAP,Change in current operating assets,-1.0,2005.0,,,,5
+osap_DelCOL,PUB_POST,OSAP,Change in current operating liabilities,-1.0,2005.0,,,,5
+osap_DelEqu,PUB_POST,OSAP,Change in equity to assets,-1.0,2005.0,,,,5
+osap_DelFINL,PUB_POST,OSAP,Change in financial liabilities,-1.0,2005.0,,,,4
+osap_DelLTI,PUB_POST,OSAP,Change in long-term investment,-1.0,2005.0,,,,4
+osap_DelNetFin,PUB_POST,OSAP,Change in net financial assets,1.0,2005.0,,,,5
+osap_DivInit,PUB_PRE,OSAP,Dividend Initiation,1.0,1995.0,,,,2
+osap_DivOmit,PUB_PRE,OSAP,Dividend Omission,-1.0,1995.0,,,,2
+osap_DivSeason,PUB_POST,OSAP,Dividend seasonality,1.0,2013.0,,,,2
+osap_DivYieldST,PUB_PRE,OSAP,Predicted div yield next month,1.0,1979.0,,,,5
+osap_dNoa,PUB_POST,OSAP,change in net operating assets,-1.0,2004.0,,,,5
+osap_DolVol,PUB_PRE,OSAP,Past trading volume,-1.0,1998.0,,,,3
+osap_EarningsConsistency,PUB_POST,OSAP,Earnings consistency,1.0,2009.0,,,,2
+osap_EarningsForecastDisparity,PUB_POST,OSAP,Long-vs-short EPS forecasts,-1.0,2011.0,,,,3
+osap_EarningsStreak,PUB_POST,OSAP,Earnings surprise streak,1.0,2012.0,,,,3
+osap_EarningsSurprise,PUB_PRE,OSAP,Earnings Surprise,1.0,1984.0,,,,2
+osap_EarnSupBig,PUB_POST,OSAP,Earnings surprise of big firms,1.0,2007.0,,,,5
+osap_EBM,PUB_POST,OSAP,Enterprise component of BM,1.0,2007.0,,,,4
+osap_EntMult,PUB_POST,OSAP,Enterprise Multiple,-1.0,2011.0,,,,2
+osap_EP,PUB_PRE,OSAP,Earnings-to-Price Ratio,1.0,1977.0,,,,2
+osap_EquityDuration,PUB_POST,OSAP,Equity Duration,-1.0,2004.0,,,,2
+osap_ExchSwitch,PUB_PRE,OSAP,Exchange Switch,-1.0,1995.0,,,,2
+osap_ExclExp,PUB_POST,OSAP,Excluded Expenses,-1.0,2003.0,,,,2
+osap_FEPS,PUB_POST,OSAP,Analyst earnings per share,1.0,2006.0,,,,4
+osap_fgr5yrLag,PUB_PRE,OSAP,Long-term EPS forecast,-1.0,1996.0,,,,3
+osap_FirmAgeMom,PUB_POST,OSAP,Firm Age - Momentum,1.0,2006.0,,,,4
+osap_ForecastDispersion,PUB_POST,OSAP,EPS Forecast Dispersion,-1.0,2002.0,,,,3
+osap_Frontier,PUB_POST,OSAP,Efficient frontier index,1.0,2009.0,,,,3
+osap_Governance,PUB_POST,OSAP,Governance Index,-1.0,2003.0,,,,2
+osap_GP,PUB_POST,OSAP,gross profits / total assets,1.0,2013.0,,,,5
+osap_GrAdExp,PUB_POST,OSAP,Growth in advertising expenses,-1.0,2014.0,,,,4
+osap_grcapx,PUB_POST,OSAP,Change in capex (two years),-1.0,2006.0,,,,5
+osap_grcapx3y,PUB_POST,OSAP,Change in capex (three years),-1.0,2006.0,,,,5
+osap_Herf,PUB_POST,OSAP,Industry concentration (sales),-1.0,2006.0,,,,3
+osap_HerfBE,PUB_POST,OSAP,Industry concentration (equity),-1.0,2006.0,,,,3
+osap_hire,PUB_POST,OSAP,Employment growth,-1.0,2014.0,,,,2
+osap_IdioVol3F,PUB_POST,OSAP,Idiosyncratic risk (3 factor),-1.0,2006.0,,,,4
+osap_IdioVolAHT,PUB_POST,OSAP,Idiosyncratic risk (AHT),-1.0,2003.0,,,,3
+osap_Illiquidity,PUB_POST,OSAP,Amihud's illiquidity,1.0,2002.0,,,,2
+osap_IndIPO,PUB_PRE,OSAP,Initial Public Offerings,-1.0,1991.0,,,,3
+osap_IndMom,PUB_PRE,OSAP,Industry Momentum,1.0,1999.0,,,,2
+osap_IndRetBig,PUB_POST,OSAP,Industry return of big firms,1.0,2007.0,,,,5
+osap_IntanBM,PUB_POST,OSAP,Intangible return using BM,-1.0,2006.0,,,,4
+osap_IntanCFP,PUB_POST,OSAP,Intangible return using CFtoP,-1.0,2006.0,,,,4
+osap_IntanEP,PUB_POST,OSAP,Intangible return using EP,-1.0,2006.0,,,,4
+osap_IntanSP,PUB_POST,OSAP,Intangible return using Sale2P,-1.0,2006.0,,,,4
+osap_IntMom,PUB_POST,OSAP,Intermediate Momentum,1.0,2012.0,,,,2
+osap_Investment,PUB_POST,OSAP,Investment to revenue,-1.0,2004.0,,,,3
+osap_InvestPPEInv,PUB_POST,OSAP,change in ppe and inv/assets,-1.0,2008.0,,,,5
+osap_InvGrowth,PUB_POST,OSAP,Inventory Growth,-1.0,2012.0,,,,2
+osap_iomom_cust,PUB_POST,OSAP,Customers momentum,1.0,2010.0,,,,2
+osap_iomom_supp,PUB_POST,OSAP,Suppliers momentum,1.0,2010.0,,,,2
+osap_Leverage,PUB_PRE,OSAP,Market leverage,1.0,1988.0,,,,2
+osap_LRreversal,PUB_PRE,OSAP,Long-run reversal,-1.0,1985.0,,,,2
+osap_MaxRet,PUB_POST,OSAP,Maximum return over month,-1.0,2011.0,,,,4
+osap_MeanRankRevGrowth,PUB_PRE,OSAP,Revenue Growth Rank,1.0,1994.0,,,,3
+osap_Mom12m,PUB_PRE,OSAP,Momentum (12 month),1.0,1993.0,,,,3
+osap_Mom12mOffSeason,PUB_POST,OSAP,Momentum without the seasonal part,1.0,2008.0,,,,5
+osap_Mom6m,PUB_PRE,OSAP,Momentum (6 month),1.0,1993.0,,,,3
+osap_Mom6mJunk,PUB_POST,OSAP,Junk Stock Momentum,1.0,2007.0,,,,3
+osap_MomOffSeason,PUB_POST,OSAP,Off season long-term reversal,-1.0,2008.0,,,,4
+osap_MomOffSeason06YrPlus,PUB_POST,OSAP,Off season reversal years 6 to 10,-1.0,2008.0,,,,7
+osap_MomOffSeason16YrPlus,PUB_POST,OSAP,Off season reversal years 16 to 20,-1.0,2008.0,,,,7
+osap_MomRev,PUB_POST,OSAP,Momentum and LT Reversal,1.0,2006.0,,,,4
+osap_MomSeason,PUB_POST,OSAP,Return seasonality years 2 to 5,1.0,2008.0,,,,6
+osap_MomSeason06YrPlus,PUB_POST,OSAP,Return seasonality years 6 to 10,1.0,2008.0,,,,6
+osap_MomSeason11YrPlus,PUB_POST,OSAP,Return seasonality years 11 to 15,1.0,2008.0,,,,6
+osap_MomSeason16YrPlus,PUB_POST,OSAP,Return seasonality years 16 to 20,1.0,2008.0,,,,6
+osap_MomSeasonShort,PUB_POST,OSAP,Return seasonality last year,1.0,2008.0,,,,4
+osap_MomVol,PUB_POST,OSAP,Momentum in high volume stocks,1.0,2000.0,,,,5
+osap_MS,PUB_POST,OSAP,Mohanram G-score,1.0,2005.0,,,,2
+osap_NetDebtFinance,PUB_POST,OSAP,Net debt financing,-1.0,2006.0,,,,3
+osap_NetDebtPrice,PUB_POST,OSAP,Net debt to price,-1.0,2007.0,,,,4
+osap_NetEquityFinance,PUB_POST,OSAP,Net equity financing,-1.0,2006.0,,,,3
+osap_NetPayoutYield,PUB_POST,OSAP,Net Payout Yield,1.0,2007.0,,,,3
+osap_NOA,PUB_POST,OSAP,Net Operating Assets,-1.0,2004.0,,,,3
+osap_OPLeverage,PUB_POST,OSAP,Operating leverage,1.0,2011.0,,,,2
+osap_OptionVolume1,PUB_POST,OSAP,Option to stock volume,-1.0,2012.0,,,,4
+osap_OrderBacklog,PUB_POST,OSAP,Order backlog,-1.0,2003.0,,,,2
+osap_OrderBacklogChg,PUB_POST,OSAP,Change in order backlog,1.0,2007.0,,,,4
+osap_OrgCap,PUB_POST,OSAP,Organizational capital,1.0,2013.0,,,,2
+osap_OScore,PUB_PRE,OSAP,O Score,-1.0,1998.0,,,,2
+osap_PatentsRD,PUB_POST,OSAP,Patents to RD expenses,1.0,2013.0,,,,4
+osap_PayoutYield,PUB_POST,OSAP,Payout Yield,1.0,2007.0,,,,2
+osap_PctAcc,PUB_POST,OSAP,Percent Operating Accruals,-1.0,2011.0,,,,3
+osap_PctTotAcc,PUB_POST,OSAP,Percent Total Accruals,-1.0,2011.0,,,,3
+osap_Price,PUB_PRE,OSAP,Price,-1.0,1973.0,,,,1
+osap_PriceDelayRsq,PUB_POST,OSAP,Price delay r square,1.0,2005.0,,,,4
+osap_PS,PUB_POST,OSAP,Piotroski F-score,1.0,2000.0,,,,2
+osap_RD,PUB_POST,OSAP,R&D over market cap,1.0,2001.0,,,,4
+osap_RDAbility,PUB_POST,OSAP,R&D ability,1.0,2013.0,,,,2
+osap_RDcap,PUB_POST,OSAP,R&D capital-to-assets,1.0,2011.0,,,,2
+osap_RDIPO,PUB_POST,OSAP,IPO and no R&D spending,-1.0,2006.0,,,,5
+osap_RDS,PUB_POST,OSAP,Real dirty surplus,1.0,2011.0,,,,3
+osap_RealizedVol,PUB_POST,OSAP,Realized (Total) Volatility,-1.0,2006.0,,,,3
+osap_Recomm_ShortInterest,PUB_POST,OSAP,Analyst Recommendations and Short-Interest,1.0,2011.0,,,,4
+osap_ResidualMomentum,PUB_POST,OSAP,Momentum based on FF3 residuals,1.0,2011.0,,,,5
+osap_retConglomerate,PUB_POST,OSAP,Conglomerate return,1.0,2012.0,,,,2
+osap_ReturnSkew,PUB_POST,OSAP,Return skewness,-1.0,2015.0,,,,2
+osap_ReturnSkew3F,PUB_POST,OSAP,Idiosyncratic skewness (3F model),-1.0,2015.0,,,,4
+osap_REV6,PUB_PRE,OSAP,Earnings forecast revisions,1.0,1996.0,,,,3
+osap_RevenueSurprise,PUB_POST,OSAP,Revenue Surprise,1.0,2006.0,,,,2
+osap_RIO_Disp,PUB_POST,OSAP,Inst Own and Forecast Dispersion,1.0,2005.0,,,,5
+osap_RIO_MB,PUB_POST,OSAP,Inst Own and Market to Book,1.0,2005.0,,,,6
+osap_RIO_Turnover,PUB_POST,OSAP,Inst Own and Turnover,1.0,2005.0,,,,4
+osap_RIO_Volatility,PUB_POST,OSAP,Inst Own and Idio Vol,1.0,2005.0,,,,5
+osap_RIVolSpread,PUB_POST,OSAP,Realized minus Implied Vol,-1.0,2009.0,,,,4
+osap_roaq,PUB_POST,OSAP,Return on assets (qtrly),1.0,2010.0,,,,4
+osap_sfe,PUB_POST,OSAP,Earnings Forecast to price,1.0,2001.0,,,,4
+osap_ShareIss1Y,PUB_POST,OSAP,Share issuance (1 year),-1.0,2008.0,,,,4
+osap_ShareIss5Y,PUB_POST,OSAP,Share issuance (5 year),-1.0,2006.0,,,,4
+osap_ShareVol,PUB_PRE,OSAP,Share Volume,-1.0,1998.0,,,,2
+osap_Size,PUB_PRE,OSAP,Size,-1.0,1981.0,,,,1
+osap_SmileSlope,PUB_POST,OSAP,Put volatility minus call volatility,-1.0,2011.0,,,,5
+osap_std_turn,PUB_POST,OSAP,Share turnover volatility,-1.0,2001.0,,,,3
+osap_STreversal,PUB_PRE,OSAP,Short term reversal,-1.0,1990.0,,,,3
+osap_SurpriseRD,PUB_POST,OSAP,Unexpected R&D increase,1.0,2004.0,,,,3
+osap_tang,PUB_POST,OSAP,Tangibility,1.0,2009.0,,,,1
+osap_Tax,PUB_POST,OSAP,Taxable income to income,1.0,2004.0,,,,4
+osap_TotalAccruals,PUB_POST,OSAP,Total accruals,-1.0,2005.0,,,,2
+osap_TrendFactor,PUB_POST,OSAP,Trend Factor,1.0,2016.0,,,,2
+osap_VolSD,PUB_POST,OSAP,Volume Variance,-1.0,2001.0,,,,2
+osap_XFIN,PUB_POST,OSAP,Net external financing,-1.0,2006.0,,,,3
+osap_zerotrade6M,PUB_POST,OSAP,Days with zero trades,1.0,2006.0,,,,4
+osap_zerotrade1M,PUB_POST,OSAP,Days with zero trades,1.0,2006.0,,,,4
+osap_zerotrade12M,PUB_POST,OSAP,Days with zero trades,1.0,2006.0,,,,4
+osap_Activism2,PUB_POST,OSAP,Active shareholders,1.0,2005.0,,,,2
+osap_AdExp,PUB_POST,OSAP,Advertising Expense,1.0,2001.0,,,,2
+osap_AgeIPO,PUB_PRE,OSAP,IPO and age,1.0,1991.0,,,,3
+osap_AnalystValue,PUB_PRE,OSAP,Analyst Value,1.0,1998.0,,,,2
+osap_AOP,PUB_PRE,OSAP,Analyst Optimism,-1.0,1998.0,,,,2
+osap_Beta,PUB_PRE,OSAP,CAPM beta,1.0,1973.0,,,,2
+osap_BetaFP,PUB_POST,OSAP,Frazzini-Pedersen Beta,1.0,2014.0,,,,2
+osap_BidAskSpread,PUB_PRE,OSAP,Bid-ask spread,1.0,1986.0,,,,2
+osap_BrandInvest,PUB_POST,OSAP,Brand capital investment,-1.0,2014.0,,,,3
+osap_ConsRecomm,PUB_POST,OSAP,Consensus Recommendation,-1.0,2001.0,,,,2
+osap_Coskewness,PUB_POST,OSAP,Coskewness,-1.0,2000.0,,,,1
+osap_DebtIssuance,PUB_PRE,OSAP,Debt Issuance,-1.0,1999.0,,,,2
+osap_DelDRC,PUB_POST,OSAP,Deferred Revenue,1.0,2013.0,,,,2
+osap_DownRecomm,PUB_POST,OSAP,Down forecast EPS,-1.0,2001.0,,,,3
+osap_FirmAge,PUB_PRE,OSAP,Firm age based on CRSP,-1.0,1984.0,,,,5
+osap_FR,PUB_POST,OSAP,Pension Funding Status,1.0,2006.0,,,,3
+osap_GrLTNOA,PUB_POST,OSAP,Growth in long term operating assets,1.0,2003.0,,,,6
+osap_GrSaleToGrInv,PUB_PRE,OSAP,Sales growth over inventory growth,1.0,1998.0,,,,5
+osap_GrSaleToGrOverhead,PUB_PRE,OSAP,Sales growth over overhead growth,1.0,1998.0,,,,5
+osap_HerfAsset,PUB_POST,OSAP,Industry concentration (assets),-1.0,2006.0,,,,3
+osap_High52,PUB_POST,OSAP,52 week high,1.0,2004.0,,,,3
+osap_IO_ShortInterest,PUB_POST,OSAP,Inst own among high short interest,1.0,2005.0,,,,6
+osap_MomOffSeason11YrPlus,PUB_POST,OSAP,Off season reversal years 11 to 15,-1.0,2008.0,,,,7
+osap_MRreversal,PUB_PRE,OSAP,Medium-run reversal,-1.0,1985.0,,,,2
+osap_NumEarnIncrease,PUB_POST,OSAP,Earnings streak length,1.0,2012.0,,,,3
+osap_OperProf,PUB_POST,OSAP,operating profits / book equity,1.0,2006.0,,,,5
+osap_OperProfRD,PUB_POST,OSAP,Operating profitability R&D adjusted,1.0,2016.0,,,,4
+osap_OptionVolume2,PUB_POST,OSAP,Option volume to average,-1.0,2012.0,,,,4
+osap_PredictedFE,PUB_PRE,OSAP,Predicted Analyst forecast error,-1.0,1998.0,,,,4
+osap_PriceDelaySlope,PUB_POST,OSAP,Price delay coeff,1.0,2005.0,,,,3
+osap_PriceDelayTstat,PUB_POST,OSAP,Price delay SE adjusted,1.0,2005.0,,,,4
+osap_ProbInformedTrading,PUB_POST,OSAP,Probability of Informed Trading,1.0,2002.0,,,,4
+osap_realestate,PUB_POST,OSAP,Real estate holdings,1.0,2010.0,,,,3
+osap_RoE,PUB_PRE,OSAP,net income / book equity,1.0,1996.0,,,,5
+osap_ShareRepurchase,PUB_PRE,OSAP,Share repurchases,1.0,1995.0,,,,2
+osap_ShortInterest,PUB_POST,OSAP,Short Interest,-1.0,2001.0,,,,2
+osap_sinAlgo,PUB_POST,OSAP,Sin Stock (selection criteria),1.0,2009.0,,,,4
+osap_skew1,PUB_POST,OSAP,Volatility smirk near the money,-1.0,2010.0,,,,5
+osap_SP,PUB_PRE,OSAP,Sales-to-price,1.0,1996.0,,,,1
+osap_Spinoff,PUB_PRE,OSAP,Spinoffs,1.0,1993.0,,,,1
+osap_UpRecomm,PUB_POST,OSAP,Up Forecast,1.0,2001.0,,,,2
+osap_VarCF,PUB_PRE,OSAP,Cash-flow  to price variance,-1.0,1996.0,,,,4
+osap_VolMkt,PUB_PRE,OSAP,Volume to market equity,-1.0,1996.0,,,,4
+osap_VolumeTrend,PUB_PRE,OSAP,Volume Trend,-1.0,1996.0,,,,2
+osap_BetaSquared,PLACEBO_PRE,OSAP,CAPM beta squred,-1.0,1973.0,,,,3
+osap_ZScore,PLACEBO_PRE,OSAP,Altman Z-Score,-1.0,1998.0,,,,2
+osap_AMq,PLACEBO_PRE,OSAP,Total assets to market (quarterly),,1992.0,,,,5
+osap_BetaDimson,PLACEBO_PRE,OSAP,Dimson Beta,,1979.0,,,,2
+osap_BMq,PLACEBO_PRE,OSAP,Book to market (quarterly),,1985.0,,,,4
+osap_BookLeverageQuarterly,PLACEBO_PRE,OSAP,Book leverage (quarterly),,1992.0,,,,3
+osap_CapTurnover,PLACEBO_PRE,OSAP,Capital turnover,1.0,1996.0,,,,2
+osap_CapTurnover_q,PLACEBO_PRE,OSAP,Capital turnover (quarterly),,1996.0,,,,3
+osap_cashdebt,PLACEBO_PRE,OSAP,CF to debt,,1989.0,,,,3
+osap_CFq,PLACEBO_PRE,OSAP,Cash flow to market quarterly,,1994.0,,,,5
+osap_currat,PLACEBO_PRE,OSAP,Current Ratio,,1989.0,,,,2
+osap_depr,PLACEBO_PRE,OSAP,Depreciation to PPE,,1992.0,,,,3
+osap_DivYield,PLACEBO_PRE,OSAP,Dividend yield for small stocks,1.0,1998.0,,,,5
+osap_DivYieldAnn,PLACEBO_PRE,OSAP,Last year's dividends over price,,1998.0,,,,5
+osap_EPq,PLACEBO_PRE,OSAP,Earnings-to-Price Ratio,,1977.0,,,,2
+osap_ETR,PLACEBO_PRE,OSAP,Effective Tax Rate,-1.0,1998.0,,,,3
+osap_fgr5yrNoLag,PLACEBO_PRE,OSAP,Long-term EPS forecast (Monthly),,1996.0,,,,4
+osap_GrGMToGrSales,PLACEBO_PRE,OSAP,Gross margin growth to sales growth,1.0,1998.0,,,,6
+osap_GrSaleToGrReceivables,PLACEBO_PRE,OSAP,Change in sales vs change in receiv,1.0,1998.0,,,,7
+osap_IntrinsicValue,PLACEBO_PRE,OSAP,Intrinsic or historical value,,1998.0,,,,4
+osap_LaborforceEfficiency,PLACEBO_PRE,OSAP,Laborforce efficiency,1.0,1998.0,,,,2
+osap_Leverage_q,PLACEBO_PRE,OSAP,Market leverage quarterly,,1988.0,,,,3
+osap_OScore_q,PLACEBO_PRE,OSAP,O Score quarterly,,1998.0,,,,3
+osap_pchcurrat,PLACEBO_PRE,OSAP,Change in Current Ratio,,1989.0,,,,4
+osap_pchdepr,PLACEBO_PRE,OSAP,Change in depreciation to PPE,,1992.0,,,,5
+osap_pchgm_pchsale,PLACEBO_PRE,OSAP,Change in gross margin vs sales,,1998.0,,,,6
+osap_pchquick,PLACEBO_PRE,OSAP,Change in quick ratio,,1989.0,,,,4
+osap_pchsaleinv,PLACEBO_PRE,OSAP,Change in sales to inventory,,1989.0,,,,5
+osap_quick,PLACEBO_PRE,OSAP,Quick ratio,,1989.0,,,,2
+osap_salecash,PLACEBO_PRE,OSAP,Sales to cash ratio,,1989.0,,,,4
+osap_saleinv,PLACEBO_PRE,OSAP,Sales to inventory,,1989.0,,,,3
+osap_salerec,PLACEBO_PRE,OSAP,Sales to receivables,,1989.0,,,,3
+osap_sgr,PLACEBO_PRE,OSAP,Annual sales growth,,1994.0,,,,3
+osap_sgr_q,PLACEBO_PRE,OSAP,Annual sales growth quarterly,,1994.0,,,,4
+osap_SP_q,PLACEBO_PRE,OSAP,Sales-to-price quarterly,,1996.0,,,,2
+osap_ZScore_q,PLACEBO_PRE,OSAP,Altman Z-Score quarterly,,1998.0,,,,3
+clz_4883,RAND,CLZ,Change in Debt ex-lease due in 2nd year scaled by lagged Capital expenditure,,,4883.0,diff(v1)/lag(v2),,13
+clz_29287,RAND,CLZ,SG&A to Current liabilities,,,29287.0,v1/v2,,4
+clz_23565,RAND,CLZ,Net income adjusted for common stock equiv. to Invest & advances other,,,23565.0,v1/v2,,12
+clz_2617,RAND,CLZ,Change in Long-term debt due in one year scaled by lagged Long-term debt,,,2617.0,diff(v1)/lag(v2),,13
+clz_27178,RAND,CLZ,Deferred taxes federal to IB adjusted for common stock equivalents,,,27178.0,v1/v2,,10
+clz_1381,RAND,CLZ,Change in Cash scaled by lagged Debt in current liab,,,1381.0,diff(v1)/lag(v2),,10
+clz_9385,RAND,CLZ,Change in Rental commit min 5th year scaled by lagged Num employees,,,9385.0,diff(v1)/lag(v2),,12
+clz_4741,RAND,CLZ,Change in Preferred dividends in arrears scaled by lagged Interest expense,,,4741.0,diff(v1)/lag(v2),,11
+clz_10156,RAND,CLZ,Change in Pretax income scaled by lagged Debt in current liab,,,10156.0,diff(v1)/lag(v2),,11
+clz_20850,RAND,CLZ,Funds from operations to Common equity,,,20850.0,v1/v2,,6
+clz_17463,RAND,CLZ,Long-term debt due in one year to Current assets,,,17463.0,v1/v2,,9
+clz_20054,RAND,CLZ,Equity in net loss earnings to Income tax total,,,20054.0,v1/v2,,9
+clz_22907,RAND,CLZ,Minority interest to Current assets other total,,,22907.0,v1/v2,,7
+clz_9409,RAND,CLZ,Change in Rental commit min 5th year scaled by lagged Pref stock liq value,,,9409.0,diff(v1)/lag(v2),,14
+clz_24891,RAND,CLZ,Stock repurchases to Dividends common,,,24891.0,v1/v2,,5
+clz_14526,RAND,CLZ,Change in Income tax state scaled by lagged Intangible assets,,,14526.0,diff(v1)/lag(v2),,10
+clz_24831,RAND,CLZ,PPE retirements to Num employees,,,24831.0,v1/v2,,5
+clz_4180,RAND,CLZ,Change in Depreciation other changes scaled by lagged Dividends common,,,4180.0,diff(v1)/lag(v2),,10
+clz_1262,RAND,CLZ,Change in Equity liq value scaled by lagged Income bef extraord,,,1262.0,diff(v1)/lag(v2),,11
+clz_6963,RAND,CLZ,Change in IB adjusted for common stock equivalents scaled by lagged Capital expenditure,,,6963.0,diff(v1)/lag(v2),,13
+clz_25268,RAND,CLZ,Pref stock redemp val to Nonop income other,,,25268.0,v1/v2,,8
+clz_5309,RAND,CLZ,Change in Num employees scaled by lagged Op income after deprec,,,5309.0,diff(v1)/lag(v2),,11
+clz_21590,RAND,CLZ,Interest capitalized to SG&A,,,21590.0,v1/v2,,4
+clz_2503,RAND,CLZ,Change in Debt convertible scaled by lagged Invest tax credit inc acct,,,2503.0,diff(v1)/lag(v2),,12
+clz_5608,RAND,CLZ,Change in Equity in net loss earnings scaled by lagged Depreciation & amort,,,5608.0,diff(v1)/lag(v2),,13
+clz_21128,RAND,CLZ,Uses of funds total to IB adjusted for common stock equivalents,,,21128.0,v1/v2,,11
+clz_24115,RAND,CLZ,Pretax income foreign to Pref stock redemp val,,,24115.0,v1/v2,,8
+clz_3375,RAND,CLZ,Change in Long-term debt issuance scaled by lagged Working capital,,,3375.0,diff(v1)/lag(v2),,10
+clz_17439,RAND,CLZ,Debt debentures to Op income after deprec,,,17439.0,v1/v2,,7
+clz_11081,RAND,CLZ,Change in PPE retirements scaled by lagged Intangible assets,,,11081.0,diff(v1)/lag(v2),,9
+clz_585,RAND,CLZ,Change in Accounts payable trade scaled by lagged SG&A,,,585.0,diff(v1)/lag(v2),,9
+clz_12289,RAND,CLZ,Change in Sales scaled by lagged Assets other,,,12289.0,diff(v1)/lag(v2),,8
+clz_19463,RAND,CLZ,Debt ex-lease due in 2nd year to Income tax deferred,,,19463.0,v1/v2,,10
+clz_21714,RAND,CLZ,Inventory decrease to Income tax total,,,21714.0,v1/v2,,6
+clz_28382,RAND,CLZ,Working capital change other change to Income bef extraord,,,28382.0,v1/v2,,9
+clz_8131,RAND,CLZ,Change in Invest & advances other scaled by lagged Assets,,,8131.0,diff(v1)/lag(v2),,10
+clz_16002,RAND,CLZ,Payable & liabilities change to Curr assets other sundry,,,16002.0,v1/v2,,9
+clz_7840,RAND,CLZ,Change in Inventories work in progress scaled by lagged Net income,,,7840.0,diff(v1)/lag(v2),,11
+clz_5697,RAND,CLZ,Change in Exchange rate effect scaled by lagged Nonop income other,,,5697.0,diff(v1)/lag(v2),,11
+clz_1294,RAND,CLZ,Change in Equity liq value scaled by lagged Income tax total,,,1294.0,diff(v1)/lag(v2),,11
+clz_26359,RAND,CLZ,Stock issuance to Op income after deprec,,,26359.0,v1/v2,,7
+clz_15458,RAND,CLZ,Change in Prepaid expenses scaled by lagged Receivables,,,15458.0,diff(v1)/lag(v2),,8
+clz_25272,RAND,CLZ,Pref stock redemp val to PPE (gross),,,25272.0,v1/v2,,7
+clz_5259,RAND,CLZ,Change in EBITDA scaled by lagged Income tax total,,,5259.0,diff(v1)/lag(v2),,9
+clz_5987,RAND,CLZ,Change in PPE and natural resources scaled by lagged Cap surplus reserve,,,5987.0,diff(v1)/lag(v2),,12
+clz_10812,RAND,CLZ,Change in PPE net scaled by lagged Dividends,,,10812.0,diff(v1)/lag(v2),,8
+clz_29160,RAND,CLZ,Research and development expense to Liabilities other,,,29160.0,v1/v2,,7
+clz_13457,RAND,CLZ,Change in Deferred taxes cash flow scaled by lagged Curr assets other sundry,,,13457.0,diff(v1)/lag(v2),,13
+clz_25529,RAND,CLZ,Accounts receivable decrease (increase) to Capex PPE sch V,,,25529.0,v1/v2,,9
+clz_7848,RAND,CLZ,Change in Inventories work in progress scaled by lagged Pref stock,,,7848.0,diff(v1)/lag(v2),,11
+clz_15227,RAND,CLZ,Change in Extra. items and disc. operations scaled by lagged Long-term debt,,,15227.0,diff(v1)/lag(v2),,12
+clz_14399,RAND,CLZ,Change in Income taxes paid scaled by lagged Invest & advances equity,,,14399.0,diff(v1)/lag(v2),,12
+clz_16848,RAND,CLZ,Common stock-carrying value to Liabilities,,,16848.0,v1/v2,,5
+clz_29089,RAND,CLZ,Pension retirem expense to IB adjusted for common stock equivalents,,,29089.0,v1/v2,,10
+clz_24459,RAND,CLZ,PPE natural resources net to EBITDA,,,24459.0,v1/v2,,6
+clz_19582,RAND,CLZ,Debt ex-lease due in 4th year to PPE (gross),,,19582.0,v1/v2,,9
+clz_6050,RAND,CLZ,Change in PPE other scaled by lagged Assets other sundry,,,6050.0,diff(v1)/lag(v2),,10
+clz_28678,RAND,CLZ,Depletion expense to Pension retirem expense,,,28678.0,v1/v2,,6
+clz_25509,RAND,CLZ,Retained earnings other adjustments to Sales,,,25509.0,v1/v2,,6
+clz_7277,RAND,CLZ,Change in Interest and related income scaled by lagged Operating expenses,,,7277.0,diff(v1)/lag(v2),,11
+clz_27412,RAND,CLZ,Deferred taxes state to Depreciation depl amort,,,27412.0,v1/v2,,7
+clz_4871,RAND,CLZ,Change in Dividends scaled by lagged Interest expense,,,4871.0,diff(v1)/lag(v2),,8
+clz_23397,RAND,CLZ,Rental commit min 5-year total to Current liabilities,,,23397.0,v1/v2,,8
+clz_26012,RAND,CLZ,Stockholders’ equity to Equity liq value,,,26012.0,v1/v2,,6
+clz_8502,RAND,CLZ,Change in Current liabilities other total scaled by lagged Receiv current other,,,8502.0,diff(v1)/lag(v2),,12
+clz_26883,RAND,CLZ,Deferred taxes to Pref stock,,,26883.0,v1/v2,,5
+clz_25875,RAND,CLZ,Receivables trade to Income tax deferred,,,25875.0,v1/v2,,6
+clz_19031,RAND,CLZ,Debt-subordinated to Common equity,,,19031.0,v1/v2,,4
+clz_4178,RAND,CLZ,Change in Depreciation other changes scaled by lagged Depreciation & amort,,,4178.0,diff(v1)/lag(v2),,11
+clz_1549,RAND,CLZ,Change in Cash and cash equivalents change scaled by lagged Sales,,,1549.0,diff(v1)/lag(v2),,11
+clz_26780,RAND,CLZ,Income tax current to Common equity,,,26780.0,v1/v2,,6
+clz_7865,RAND,CLZ,Change in Inventories work in progress scaled by lagged SG&A,,,7865.0,diff(v1)/lag(v2),,10
+clz_3750,RAND,CLZ,Change in Debt notes scaled by lagged Pretax income,,,3750.0,diff(v1)/lag(v2),,9
+clz_7116,RAND,CLZ,Change in Income bf extraordinary scaled by lagged Intangible assets,,,7116.0,diff(v1)/lag(v2),,10
+clz_20061,RAND,CLZ,Exchange rate effect to Current assets other total,,,20061.0,v1/v2,,8
+clz_6712,RAND,CLZ,Change in Uses of funds total scaled by lagged Long-term debt,,,6712.0,diff(v1)/lag(v2),,11
+clz_213,RAND,CLZ,Change in Current assets scaled by lagged Depreciation & amort,,,213.0,diff(v1)/lag(v2),,10
+clz_25404,RAND,CLZ,Retained earnings restatement to Cost of goods sold,,,25404.0,v1/v2,,8
+clz_8973,RAND,CLZ,Change in Minority interest scaled by lagged Current assets,,,8973.0,diff(v1)/lag(v2),,9
+clz_14542,RAND,CLZ,Change in Income tax state scaled by lagged PPE net,,,14542.0,diff(v1)/lag(v2),,10
+clz_9809,RAND,CLZ,Change in Nonop income scaled by lagged Income tax total,,,9809.0,diff(v1)/lag(v2),,10
+clz_17056,RAND,CLZ,Debt capitalized lease obligations to Retained earnings,,,17056.0,v1/v2,,7
+clz_25808,RAND,CLZ,Retained earnings cumulative translation adjustment to Stockholders’ equity,,,25808.0,v1/v2,,8
+clz_2780,RAND,CLZ,Change in Debt due in 3rd year scaled by lagged Pref stock redemp val,,,2780.0,diff(v1)/lag(v2),,14
+clz_16440,RAND,CLZ,Cash to Income tax total,,,16440.0,v1/v2,,5
+clz_26011,RAND,CLZ,Stockholders’ equity to Common equity,,,26011.0,v1/v2,,5
+clz_2833,RAND,CLZ,Change in Debt due in 4th year scaled by lagged Liabilities,,,2833.0,diff(v1)/lag(v2),,11
+clz_20885,RAND,CLZ,Funds from operations to Pretax income,,,20885.0,v1/v2,,6
+clz_18374,RAND,CLZ,Long-term debt reduction to Sales,,,18374.0,v1/v2,,5
+clz_13921,RAND,CLZ,Change in Income tax foreign scaled by lagged Equity liq value,,,13921.0,diff(v1)/lag(v2),,11
+clz_21372,RAND,CLZ,Income before extraordinary items cf to Rental expense,,,21372.0,v1/v2,,8
+clz_23080,RAND,CLZ,Rental commit min 1st year to Op income after deprec,,,23080.0,v1/v2,,10
+clz_18840,RAND,CLZ,Depreciation other changes to Cost of goods sold,,,18840.0,v1/v2,,8
+clz_2993,RAND,CLZ,Change in Depreciation of tangible fixed assets scaled by lagged Current assets,,,2993.0,diff(v1)/lag(v2),,12
+clz_6506,RAND,CLZ,Change in Sources of funds other scaled by lagged Assets,,,6506.0,diff(v1)/lag(v2),,10
+clz_15493,RAND,CLZ,Change in Pension retirem expense scaled by lagged Earnings before interest and taxes,,,15493.0,diff(v1)/lag(v2),,13
+clz_9851,RAND,CLZ,Change in Nonop income other scaled by lagged Current liabilities,,,9851.0,diff(v1)/lag(v2),,10
+clz_25603,RAND,CLZ,Receiv current other to Depreciation & amort,,,25603.0,v1/v2,,7
+clz_8489,RAND,CLZ,Change in Current liabilities other total scaled by lagged Market equity FYE,,,8489.0,diff(v1)/lag(v2),,12
+clz_4463,RAND,CLZ,Change in Debt unamortized debt discount and other scaled by lagged Notes payable st,,,4463.0,diff(v1)/lag(v2),,14
+clz_15921,RAND,CLZ,Assets and liabilities other net change to Stockholders’ equity,,,15921.0,v1/v2,,9
+clz_10922,RAND,CLZ,Change in PPE ending balance scaled by lagged Curr assets other sundry,,,10922.0,diff(v1)/lag(v2),,12
+clz_25405,RAND,CLZ,Retained earnings restatement to Common stock,,,25405.0,v1/v2,,6
+clz_5609,RAND,CLZ,Change in Equity in net loss earnings scaled by lagged Depreciation depl amort,,,5609.0,diff(v1)/lag(v2),,13
+clz_15533,RAND,CLZ,Change in Pension retirem expense scaled by lagged Pension retirem expense,,,15533.0,diff(v1)/lag(v2),,11
+clz_26176,RAND,CLZ,Special items to Deferred taxes,,,26176.0,v1/v2,,5
+clz_1426,RAND,CLZ,Change in Cash scaled by lagged Interest expense,,,1426.0,diff(v1)/lag(v2),,8
+clz_20735,RAND,CLZ,Funds from operations other to Num employees,,,20735.0,v1/v2,,7
+clz_4900,RAND,CLZ,Change in Debt ex-lease due in 2nd year scaled by lagged Num employees,,,4900.0,diff(v1)/lag(v2),,13
+clz_28498,RAND,CLZ,Accrued expenses to Cash & ST investments,,,28498.0,v1/v2,,7
+clz_13599,RAND,CLZ,Change in Deferred taxes foreign scaled by lagged Cost of goods sold,,,13599.0,diff(v1)/lag(v2),,12
+clz_26284,RAND,CLZ,Sale of PPE to Invest & advances equity,,,26284.0,v1/v2,,8
+clz_5601,RAND,CLZ,Change in Equity in net loss earnings scaled by lagged Equity liq value,,,5601.0,diff(v1)/lag(v2),,13
+clz_17422,RAND,CLZ,Debt debentures to Income bef extraord,,,17422.0,v1/v2,,6
+clz_20396,RAND,CLZ,PPE and natural resources to Equity liq value,,,20396.0,v1/v2,,8
+clz_18563,RAND,CLZ,Income  from discontinued operations to Inventories,,,18563.0,v1/v2,,6
+clz_27405,RAND,CLZ,Deferred taxes state to Common equity tangible,,,27405.0,v1/v2,,7
+clz_27881,RAND,CLZ,Income taxes other to Invest tax credit inc acct,,,27881.0,v1/v2,,9
+clz_3678,RAND,CLZ,Change in Debt mortgages & other secured scaled by lagged Liabilities,,,3678.0,diff(v1)/lag(v2),,11
+clz_2904,RAND,CLZ,Change in Debt due in 5th year scaled by lagged Op income after deprec,,,2904.0,diff(v1)/lag(v2),,14
+clz_10154,RAND,CLZ,Change in Pretax income scaled by lagged Cost of goods sold,,,10154.0,diff(v1)/lag(v2),,11
+clz_10916,RAND,CLZ,Change in PPE beginning balance scaled by lagged Interest expense,,,10916.0,diff(v1)/lag(v2),,10
+clz_27208,RAND,CLZ,Deferred taxes federal to Def taxes + inv tax cred,,,27208.0,v1/v2,,10
+clz_25957,RAND,CLZ,Sales to Capex PPE sch V,,,25957.0,v1/v2,,6
+clz_28581,RAND,CLZ,Advertising expense to Intangible assets,,,28581.0,v1/v2,,5
+clz_2439,RAND,CLZ,Change in Debt subordinated convertible scaled by lagged Invest & advances equity,,,2439.0,diff(v1)/lag(v2),,12
+clz_19687,RAND,CLZ,Earnings before interest and taxes to Dividends pref,,,19687.0,v1/v2,,8
+clz_566,RAND,CLZ,Change in Accounts payable trade scaled by lagged PPE (gross),,,566.0,diff(v1)/lag(v2),,10
+clz_5806,RAND,CLZ,Change in PPE construction in progress scaled by lagged Dividends pref,,,5806.0,diff(v1)/lag(v2),,11
+clz_25690,RAND,CLZ,Receivables estimated doubtful to Sales,,,25690.0,v1/v2,,5
+clz_19558,RAND,CLZ,Debt ex-lease due in 4th year to Dividends,,,19558.0,v1/v2,,8
+clz_21354,RAND,CLZ,Income before extraordinary items cf to PPE (gross),,,21354.0,v1/v2,,8
+clz_16196,RAND,CLZ,Acquisitions sales contribution to Current assets other total,,,16196.0,v1/v2,,8
+clz_21314,RAND,CLZ,Income before extraordinary items cf to Assets,,,21314.0,v1/v2,,7
+clz_28847,RAND,CLZ,Extra. items and disc. operations to Liabilities other,,,28847.0,v1/v2,,8
+clz_26494,RAND,CLZ,Treasury stock (all capital) to Pref stock liq value,,,26494.0,v1/v2,,9
+clz_16664,RAND,CLZ,Capitalized leases due in 4th year to Equity liq value,,,16664.0,v1/v2,,10
+clz_10886,RAND,CLZ,Change in PPE beginning balance scaled by lagged Intangible assets,,,10886.0,diff(v1)/lag(v2),,10
+clz_17010,RAND,CLZ,Debt capitalized lease obligations to Assets other sundry,,,17010.0,v1/v2,,8
+clz_8474,RAND,CLZ,Change in Current liabilities other total scaled by lagged EBITDA,,,8474.0,diff(v1)/lag(v2),,10
+clz_17420,RAND,CLZ,Debt debentures to Num employees,,,17420.0,v1/v2,,5
+clz_14673,RAND,CLZ,Change in Excise taxes scaled by lagged Pref stock,,,14673.0,diff(v1)/lag(v2),,9
+clz_23461,RAND,CLZ,Marketable securities adjustment to Invest & advances other,,,23461.0,v1/v2,,8
+clz_22621,RAND,CLZ,Current liabilities other sundry to Deferred taxes,,,22621.0,v1/v2,,7
+clz_8374,RAND,CLZ,Change in Short-term investments scaled by lagged Sales,,,8374.0,diff(v1)/lag(v2),,8
+clz_2320,RAND,CLZ,Change in Convertible debt and stock scaled by lagged Pretax income,,,2320.0,diff(v1)/lag(v2),,11
+clz_15339,RAND,CLZ,Change in Interest expense scaled by lagged Rental expense,,,15339.0,diff(v1)/lag(v2),,9
+clz_4399,RAND,CLZ,Change in Debt-subordinated scaled by lagged Op income after deprec,,,4399.0,diff(v1)/lag(v2),,10
+clz_5835,RAND,CLZ,Change in PPE construction in progress scaled by lagged Pref stock redemp val,,,5835.0,diff(v1)/lag(v2),,13
+clz_23120,RAND,CLZ,Rental commit min 2nd year to Depreciation depl amort,,,23120.0,v1/v2,,9
+clz_6338,RAND,CLZ,Change in Funds from operations other scaled by lagged Invest tax credit inc acct,,,6338.0,diff(v1)/lag(v2),,14
+clz_20673,RAND,CLZ,Financing activities net cash flow to IB adjusted for common stock equivalents,,,20673.0,v1/v2,,12
+clz_2140,RAND,CLZ,Change in Deferred charges scaled by lagged Working capital,,,2140.0,diff(v1)/lag(v2),,9
+clz_5266,RAND,CLZ,Change in Num employees scaled by lagged Current assets other total,,,5266.0,diff(v1)/lag(v2),,11
+clz_28401,RAND,CLZ,Working capital change other change to PPE (gross),,,28401.0,v1/v2,,8
+clz_9273,RAND,CLZ,Change in Rental commit min 3rd year scaled by lagged Notes payable st,,,9273.0,diff(v1)/lag(v2),,13
+clz_18823,RAND,CLZ,Deprec end bal (Sch VI) to Operating expenses,,,18823.0,v1/v2,,8
+clz_21866,RAND,CLZ,Inventories raw materials to Debt in current liab,,,21866.0,v1/v2,,8
+clz_14409,RAND,CLZ,Change in Income taxes paid scaled by lagged Op income after deprec,,,14409.0,diff(v1)/lag(v2),,12
+clz_23848,RAND,CLZ,Operating activities net cash flow to SG&A,,,23848.0,v1/v2,,7
+clz_19991,RAND,CLZ,Equity in earnings unconsolidated subsidiaries to Interest expense,,,19991.0,v1/v2,,8
+clz_14947,RAND,CLZ,Change in Accrued expenses scaled by lagged Operating expenses,,,14947.0,diff(v1)/lag(v2),,9
+clz_7149,RAND,CLZ,Change in Income bf extraordinary scaled by lagged Rental expense,,,7149.0,diff(v1)/lag(v2),,10
+clz_6480,RAND,CLZ,Change in Funds from operations scaled by lagged Pretax income,,,6480.0,diff(v1)/lag(v2),,10
+clz_13693,RAND,CLZ,Change in Income tax deferred scaled by lagged Notes payable st,,,13693.0,diff(v1)/lag(v2),,11
+clz_1149,RAND,CLZ,Change in Capex PPE sch V scaled by lagged Op income after deprec,,,1149.0,diff(v1)/lag(v2),,13
+clz_13734,RAND,CLZ,Change in Def taxes + inv tax cred scaled by lagged Depreciation depl amort,,,13734.0,diff(v1)/lag(v2),,14
+clz_19107,RAND,CLZ,Debt unamortized debt discount and other to Dividends pref,,,19107.0,v1/v2,,9
+clz_14870,RAND,CLZ,Change in Working capital change total scaled by lagged Pref stock redemp val,,,14870.0,diff(v1)/lag(v2),,13
+clz_25112,RAND,CLZ,Pref stock nonredeemable to Debt in current liab,,,25112.0,v1/v2,,8
+clz_27180,RAND,CLZ,Deferred taxes federal to Invested capital,,,27180.0,v1/v2,,6
+clz_13501,RAND,CLZ,Change in Deferred taxes cash flow scaled by lagged PPE (gross),,,13501.0,diff(v1)/lag(v2),,11
+clz_24977,RAND,CLZ,Pref stock to Nonop income,,,24977.0,v1/v2,,5
+clz_15741,RAND,CLZ,Accounting changes cumulative effect to Equity liq value,,,15741.0,v1/v2,,8
+clz_21585,RAND,CLZ,Interest capitalized to Working capital,,,21585.0,v1/v2,,5
+clz_16997,RAND,CLZ,Deferred charges to Income tax deferred,,,16997.0,v1/v2,,6
+clz_12955,RAND,CLZ,Change in Treasury stock preferred scaled by lagged Dividends common,,,12955.0,diff(v1)/lag(v2),,10
+clz_11805,RAND,CLZ,Change in Retained earnings other adjustments scaled by lagged Net income,,,11805.0,diff(v1)/lag(v2),,11
+clz_7978,RAND,CLZ,Change in Invest tax credit inc acct scaled by lagged Pref stock,,,7978.0,diff(v1)/lag(v2),,12
+clz_9460,RAND,CLZ,Change in Rental commit min 5-year total scaled by lagged Invest & advances other,,,9460.0,diff(v1)/lag(v2),,14
+clz_11333,RAND,CLZ,Change in Pref stock liq value scaled by lagged Earnings before interest and taxes,,,11333.0,diff(v1)/lag(v2),,14
+clz_24926,RAND,CLZ,Stock repurchases to Stockholders’ equity,,,24926.0,v1/v2,,5
+clz_16406,RAND,CLZ,Cash to Num employees,,,16406.0,v1/v2,,4
+clz_13619,RAND,CLZ,Change in Deferred taxes foreign scaled by lagged Invest & advances equity,,,13619.0,diff(v1)/lag(v2),,12
+clz_3552,RAND,CLZ,Change in Long-term debt reduction scaled by lagged Nonop income other,,,3552.0,diff(v1)/lag(v2),,11
+clz_25815,RAND,CLZ,Retained earnings cumulative translation adjustment to Operating expenses,,,25815.0,v1/v2,,8
+clz_16010,RAND,CLZ,Payable & liabilities change to Common equity,,,16010.0,v1/v2,,7
+clz_10187,RAND,CLZ,Change in Pretax income scaled by lagged PPE net,,,10187.0,diff(v1)/lag(v2),,9
+clz_11221,RAND,CLZ,Change in Pref stock scaled by lagged Nonop income,,,11221.0,diff(v1)/lag(v2),,9
+clz_29232,RAND,CLZ,Rental expense to Op income after deprec,,,29232.0,v1/v2,,7
+clz_28605,RAND,CLZ,Advertising expense to Stockholders’ equity,,,28605.0,v1/v2,,5
+clz_10015,RAND,CLZ,Change in Order backlog scaled by lagged Assets other sundry,,,10015.0,diff(v1)/lag(v2),,10
+clz_22522,RAND,CLZ,Current liabilities other total to Dividends,,,22522.0,v1/v2,,6
+clz_15362,RAND,CLZ,Change in Operating expenses scaled by lagged Dividends,,,15362.0,diff(v1)/lag(v2),,8
+clz_22791,RAND,CLZ,LIFO reserve to Interest expense,,,22791.0,v1/v2,,5
+clz_23974,RAND,CLZ,Pretax income to Depreciation & amort,,,23974.0,v1/v2,,6
+clz_20391,RAND,CLZ,PPE and natural resources to Assets,,,20391.0,v1/v2,,6
+clz_1754,RAND,CLZ,Change in Capitalized leases due in 4th year scaled by lagged Rental expense,,,1754.0,diff(v1)/lag(v2),,13
+clz_19066,RAND,CLZ,Debt-subordinated to Pretax income,,,19066.0,v1/v2,,4
+clz_18523,RAND,CLZ,Debt notes to Income tax deferred,,,18523.0,v1/v2,,6
+clz_5594,RAND,CLZ,Change in Equity in net loss earnings scaled by lagged Assets other,,,5594.0,diff(v1)/lag(v2),,12
+clz_11012,RAND,CLZ,Change in PPE other changes scaled by lagged Income bef extraord,,,11012.0,diff(v1)/lag(v2),,11
+clz_25219,RAND,CLZ,Pref stock redeemable to Def taxes + inv tax cred,,,25219.0,v1/v2,,10
+clz_252,RAND,CLZ,Change in Current assets scaled by lagged Income tax deferred,,,252.0,diff(v1)/lag(v2),,10
+clz_8493,RAND,CLZ,Change in Current liabilities other total scaled by lagged Notes payable st,,,8493.0,diff(v1)/lag(v2),,12
+clz_1645,RAND,CLZ,Change in Capitalized leases due in 3rd year scaled by lagged Dividends common,,,1645.0,diff(v1)/lag(v2),,13
+clz_21747,RAND,CLZ,Inventories finished goods to Income bef extraord,,,21747.0,v1/v2,,7
+clz_24647,RAND,CLZ,PPE beginning balance to Current liabilities,,,24647.0,v1/v2,,6
+clz_28487,RAND,CLZ,Accrued expenses to Curr assets other sundry,,,28487.0,v1/v2,,7
+clz_23949,RAND,CLZ,Op income after deprec to Current liabilities,,,23949.0,v1/v2,,7
+clz_2792,RAND,CLZ,Change in Debt due in 3rd year scaled by lagged Operating expenses,,,2792.0,diff(v1)/lag(v2),,12
+clz_8512,RAND,CLZ,Change in Current liabilities other total scaled by lagged Operating expenses,,,8512.0,diff(v1)/lag(v2),,11
+clz_11843,RAND,CLZ,Change in Accounts receivable decrease (increase) scaled by lagged Cash & ST investments,,,11843.0,diff(v1)/lag(v2),,13
+clz_15587,RAND,CLZ,Change in Research and development expense scaled by lagged Receiv current other,,,15587.0,diff(v1)/lag(v2),,12
+clz_15102,RAND,CLZ,Change in Extraordinary items scaled by lagged Dividends,,,15102.0,diff(v1)/lag(v2),,8
+clz_17011,RAND,CLZ,Debt capitalized lease obligations to Assets,,,17011.0,v1/v2,,6
+clz_28341,RAND,CLZ,Working capital to Pretax income,,,28341.0,v1/v2,,5
+clz_12995,RAND,CLZ,Change in Treasury stock preferred scaled by lagged Working capital,,,12995.0,diff(v1)/lag(v2),,10
+clz_24749,RAND,CLZ,PPE other changes to Capital expenditure,,,24749.0,v1/v2,,6
+clz_10313,RAND,CLZ,Change in Pretax income foreign scaled by lagged Notes payable st,,,10313.0,diff(v1)/lag(v2),,11
+clz_28746,RAND,CLZ,Extra. items and discontinued operations to Current assets other total,,,28746.0,v1/v2,,10
+clz_7493,RAND,CLZ,Change in Inventory decrease scaled by lagged Depreciation & amort,,,7493.0,diff(v1)/lag(v2),,10
+clz_9303,RAND,CLZ,Change in Rental commit min 4th year scaled by lagged Capital expenditure,,,9303.0,diff(v1)/lag(v2),,12
+clz_8304,RAND,CLZ,Change in Investing activities net cash flow scaled by lagged Pref stock liq value,,,8304.0,diff(v1)/lag(v2),,14
+clz_16677,RAND,CLZ,Capitalized leases due in 4th year to EBITDA,,,16677.0,v1/v2,,8
+clz_8018,RAND,CLZ,Change in Investing activities other scaled by lagged Earnings before interest and taxes,,,8018.0,diff(v1)/lag(v2),,13
+clz_6041,RAND,CLZ,Change in PPE and natural resources scaled by lagged Interest expense,,,6041.0,diff(v1)/lag(v2),,11
+clz_20853,RAND,CLZ,Funds from operations to Cash & ST investments,,,20853.0,v1/v2,,8
+clz_7531,RAND,CLZ,Change in Inventory decrease scaled by lagged Deferred taxes,,,7531.0,diff(v1)/lag(v2),,9
+clz_19100,RAND,CLZ,Debt unamortized debt discount and other to Cost of goods sold,,,19100.0,v1/v2,,11
+clz_18178,RAND,CLZ,Long-term debt issuance to Receivables,,,18178.0,v1/v2,,5
+clz_27447,RAND,CLZ,Deferred taxes state to Sales,,,27447.0,v1/v2,,5
+clz_5747,RAND,CLZ,Change in PPE buildings scaled by lagged Income bef extraord,,,5747.0,diff(v1)/lag(v2),,10
+clz_18804,RAND,CLZ,Deprec end bal (Sch VI) to Notes payable st,,,18804.0,v1/v2,,9
+clz_15422,RAND,CLZ,Change in Prepaid expenses scaled by lagged Long-term debt,,,15422.0,diff(v1)/lag(v2),,9
+clz_14411,RAND,CLZ,Change in Income taxes paid scaled by lagged PPE (gross),,,14411.0,diff(v1)/lag(v2),,10
+clz_24004,RAND,CLZ,Pretax income domestic to Assets other,,,24004.0,v1/v2,,6
+clz_21451,RAND,CLZ,Interest and related income to Dividends pref,,,21451.0,v1/v2,,7
+clz_3646,RAND,CLZ,Change in Debt mortgages & other secured scaled by lagged Assets,,,3646.0,diff(v1)/lag(v2),,11
+clz_28450,RAND,CLZ,Working capital change total to Invested capital,,,28450.0,v1/v2,,7
+clz_20302,RAND,CLZ,PPE and machinery to PPE net,,,20302.0,v1/v2,,6
+clz_2386,RAND,CLZ,Change in Debt senior convertible scaled by lagged PPE (gross),,,2386.0,diff(v1)/lag(v2),,10
+clz_26218,RAND,CLZ,Sale of property to Invest tax credit inc acct,,,26218.0,v1/v2,,9
+clz_15731,RAND,CLZ,Accounting changes cumulative effect to Current assets other total,,,15731.0,v1/v2,,9
+clz_6908,RAND,CLZ,Change in Income bef extraord scaled by lagged Depreciation & amort,,,6908.0,diff(v1)/lag(v2),,11
+clz_13971,RAND,CLZ,Change in Income tax foreign scaled by lagged Interest expense,,,13971.0,diff(v1)/lag(v2),,10
+clz_17368,RAND,CLZ,Debt convertible to Liabilities,,,17368.0,v1/v2,,4
+clz_27935,RAND,CLZ,Income tax payable to Dividends,,,27935.0,v1/v2,,5
+clz_1006,RAND,CLZ,Change in Cap surplus reserve scaled by lagged Intangible assets,,,1006.0,diff(v1)/lag(v2),,10
+clz_4225,RAND,CLZ,Change in Depreciation other changes scaled by lagged SG&A,,,4225.0,diff(v1)/lag(v2),,9
+clz_6648,RAND,CLZ,Change in Uses of funds other scaled by lagged Depreciation & amort,,,6648.0,diff(v1)/lag(v2),,12
+clz_5271,RAND,CLZ,Change in Num employees scaled by lagged Assets,,,5271.0,diff(v1)/lag(v2),,8
+clz_29246,RAND,CLZ,Rental expense to Def taxes + inv tax cred,,,29246.0,v1/v2,,9
+clz_21267,RAND,CLZ,Income bef extraord to Common equity tangible,,,21267.0,v1/v2,,7
+clz_24291,RAND,CLZ,PPE in progress to Retained earnings,,,24291.0,v1/v2,,6
+clz_7136,RAND,CLZ,Change in Income bf extraordinary scaled by lagged Retained earnings,,,7136.0,diff(v1)/lag(v2),,10
+clz_19522,RAND,CLZ,Debt ex-lease due in 3rd year to Retained earnings,,,19522.0,v1/v2,,9
+clz_18187,RAND,CLZ,Long-term debt issuance to Operating expenses,,,18187.0,v1/v2,,6
+clz_23249,RAND,CLZ,Rental commit min 4th year to Depreciation & amort,,,23249.0,v1/v2,,9
+clz_25723,RAND,CLZ,Receivables to Dividends,,,25723.0,v1/v2,,3
+clz_28104,RAND,CLZ,Income tax refund to Interest expense,,,28104.0,v1/v2,,6
+clz_18373,RAND,CLZ,Long-term debt reduction to Receivables,,,18373.0,v1/v2,,5
+clz_14661,RAND,CLZ,Change in Excise taxes scaled by lagged Current liabilities,,,14661.0,diff(v1)/lag(v2),,9
+clz_1808,RAND,CLZ,Change in Capitalized leases due in 5th year scaled by lagged Receivables,,,1808.0,diff(v1)/lag(v2),,12
+clz_5899,RAND,CLZ,Change in PPE and machinery scaled by lagged Pref stock liq value,,,5899.0,diff(v1)/lag(v2),,12
+clz_11675,RAND,CLZ,Change in Retained earnings scaled by lagged Net income,,,11675.0,diff(v1)/lag(v2),,9
+clz_16169,RAND,CLZ,Acquisitions income contribution to Market equity FYE,,,16169.0,v1/v2,,7
+clz_8670,RAND,CLZ,Change in Current liabilities scaled by lagged Num employees,,,8670.0,diff(v1)/lag(v2),,9
+clz_28873,RAND,CLZ,Extra. items and disc. operations to Pension retirem expense,,,28873.0,v1/v2,,9
+clz_20042,RAND,CLZ,Equity in net loss earnings to PPE net,,,20042.0,v1/v2,,8
+clz_10565,RAND,CLZ,Change in PPE land and improvements net scaled by lagged Invest & advances other,,,10565.0,diff(v1)/lag(v2),,14
+clz_21661,RAND,CLZ,Inventory decrease to Assets,,,21661.0,v1/v2,,4
+clz_11815,RAND,CLZ,Change in Retained earnings other adjustments scaled by lagged Pref stock redemp val,,,11815.0,diff(v1)/lag(v2),,13
+clz_24900,RAND,CLZ,Stock repurchases to Income bf extraordinary,,,24900.0,v1/v2,,6
+clz_24353,RAND,CLZ,PPE land and improvements net to Pref stock,,,24353.0,v1/v2,,8
+clz_21535,RAND,CLZ,Interest capitalized to Common equity,,,21535.0,v1/v2,,5
+clz_24051,RAND,CLZ,Pretax income domestic to Retained earnings,,,24051.0,v1/v2,,6
+clz_15927,RAND,CLZ,Assets and liabilities other net change to Interest expense,,,15927.0,v1/v2,,9
+clz_13770,RAND,CLZ,Change in Def taxes + inv tax cred scaled by lagged Stockholders’ equity,,,13770.0,diff(v1)/lag(v2),,13
+clz_15779,RAND,CLZ,Accounting changes cumulative effect to Pref stock liq value,,,15779.0,v1/v2,,9
+clz_998,RAND,CLZ,Change in Cap surplus reserve scaled by lagged Earnings before interest and taxes,,,998.0,diff(v1)/lag(v2),,13
+clz_1154,RAND,CLZ,Change in Capex PPE sch V scaled by lagged Pref stock liq value,,,1154.0,diff(v1)/lag(v2),,13
+clz_26578,RAND,CLZ,Treasury stock preferred to Current assets,,,26578.0,v1/v2,,6
+clz_23272,RAND,CLZ,Rental commit min 4th year to Nonop income,,,23272.0,v1/v2,,8
+clz_14813,RAND,CLZ,Change in Working capital change other change scaled by lagged Def taxes + inv tax cred,,,14813.0,diff(v1)/lag(v2),,16
+clz_10659,RAND,CLZ,Change in PPE machinery scaled by lagged Rental expense,,,10659.0,diff(v1)/lag(v2),,9
+clz_9608,RAND,CLZ,Change in Net income scaled by lagged Receivables,,,9608.0,diff(v1)/lag(v2),,8
+clz_13766,RAND,CLZ,Change in Def taxes + inv tax cred scaled by lagged Retained earnings,,,13766.0,diff(v1)/lag(v2),,13
+clz_25669,RAND,CLZ,Receivables estimated doubtful to Invest tax credit inc acct,,,25669.0,v1/v2,,9
+clz_11650,RAND,CLZ,Change in Retained earnings scaled by lagged Common stock,,,11650.0,diff(v1)/lag(v2),,9
+clz_19634,RAND,CLZ,Debt ex-lease due in 5th year to Invest tax credit inc acct,,,19634.0,v1/v2,,12
+clz_20271,RAND,CLZ,PPE and machinery to Debt in current liab,,,20271.0,v1/v2,,8
+clz_8175,RAND,CLZ,Change in Invest & advances other scaled by lagged Pref stock redemp val,,,8175.0,diff(v1)/lag(v2),,13
+clz_25647,RAND,CLZ,Receivables estimated doubtful to Equity liq value,,,25647.0,v1/v2,,7
+clz_16892,RAND,CLZ,Common stock equivalents dollar savings to Long-term debt,,,16892.0,v1/v2,,8
+clz_7005,RAND,CLZ,Change in IB adjusted for common stock equivalents scaled by lagged Pref stock redemp val,,,7005.0,diff(v1)/lag(v2),,15
+clz_11638,RAND,CLZ,Change in Retained earnings scaled by lagged Current assets,,,11638.0,diff(v1)/lag(v2),,9
+clz_12006,RAND,CLZ,Change in Receivables estimated doubtful scaled by lagged PPE (gross),,,12006.0,diff(v1)/lag(v2),,10
+clz_21510,RAND,CLZ,Intangible assets to Common stock,,,21510.0,v1/v2,,5
+clz_18271,RAND,CLZ,Long-term debt tied to prime to Debt in current liab,,,18271.0,v1/v2,,10
+clz_14671,RAND,CLZ,Change in Excise taxes scaled by lagged PPE (gross),,,14671.0,diff(v1)/lag(v2),,9
+clz_8145,RAND,CLZ,Change in Invest & advances other scaled by lagged Dividends common,,,8145.0,diff(v1)/lag(v2),,11
+clz_13016,RAND,CLZ,Change in Income taxes accrued change scaled by lagged Debt in current liab,,,13016.0,diff(v1)/lag(v2),,13
+clz_9810,RAND,CLZ,Change in Nonop income scaled by lagged Working capital,,,9810.0,diff(v1)/lag(v2),,9
+clz_23251,RAND,CLZ,Rental commit min 4th year to Dividends common,,,23251.0,v1/v2,,8
+clz_22125,RAND,CLZ,Investing activities other to Long-term debt,,,22125.0,v1/v2,,6
+clz_6843,RAND,CLZ,Change in Gross profit scaled by lagged Depreciation & amort,,,6843.0,diff(v1)/lag(v2),,10
+clz_10436,RAND,CLZ,Change in PPE buildings net scaled by lagged Current liabilities,,,10436.0,diff(v1)/lag(v2),,10
+clz_5825,RAND,CLZ,Change in PPE construction in progress scaled by lagged Net income,,,5825.0,diff(v1)/lag(v2),,11
+clz_24978,RAND,CLZ,Pref stock to Nonop income other,,,24978.0,v1/v2,,6
+clz_19134,RAND,CLZ,Debt unamortized debt discount and other to Pref stock,,,19134.0,v1/v2,,9
+clz_17524,RAND,CLZ,Long-term debt due in one year to Rental expense,,,17524.0,v1/v2,,9
+clz_25689,RAND,CLZ,Receivables estimated doubtful to Receivables,,,25689.0,v1/v2,,5
+clz_11980,RAND,CLZ,Change in Receivables estimated doubtful scaled by lagged Dividends common,,,11980.0,diff(v1)/lag(v2),,10
+clz_6208,RAND,CLZ,Change in Financing activities other scaled by lagged Invest tax credit inc acct,,,6208.0,diff(v1)/lag(v2),,13
+clz_2687,RAND,CLZ,Change in Debt due in 2nd year scaled by lagged Dividends,,,2687.0,diff(v1)/lag(v2),,11
+clz_15434,RAND,CLZ,Change in Prepaid expenses scaled by lagged Income bf extraordinary,,,15434.0,diff(v1)/lag(v2),,10
+clz_26199,RAND,CLZ,Sale of property to Cost of goods sold,,,26199.0,v1/v2,,8
+clz_4914,RAND,CLZ,Change in Debt ex-lease due in 2nd year scaled by lagged Market equity FYE,,,4914.0,diff(v1)/lag(v2),,14
+clz_29176,RAND,CLZ,Research and development expense to Receivables,,,29176.0,v1/v2,,6
+clz_22920,RAND,CLZ,Minority interest to Cost of goods sold,,,22920.0,v1/v2,,7
+clz_1881,RAND,CLZ,Change in Cost of goods sold scaled by lagged Interest expense,,,1881.0,diff(v1)/lag(v2),,11
+clz_19604,RAND,CLZ,Debt ex-lease due in 5th year to Current assets,,,19604.0,v1/v2,,9
+clz_23053,RAND,CLZ,Rental commit min 1st year to Long-term debt,,,23053.0,v1/v2,,8
+clz_26477,RAND,CLZ,Treasury stock (all capital) to Inventories,,,26477.0,v1/v2,,6
+clz_2525,RAND,CLZ,Change in Debt convertible scaled by lagged Stockholders’ equity,,,2525.0,diff(v1)/lag(v2),,9
+clz_19943,RAND,CLZ,Equity in earnings unconsolidated subsidiaries to Cash & ST investments,,,19943.0,v1/v2,,10
+clz_10229,RAND,CLZ,Change in Pretax income domestic scaled by lagged EBITDA,,,10229.0,diff(v1)/lag(v2),,9
+clz_26690,RAND,CLZ,Income taxes accrued change to Pref stock redemp val,,,26690.0,v1/v2,,9
+clz_20451,RAND,CLZ,PPE other to Current assets other total,,,20451.0,v1/v2,,7
+clz_9879,RAND,CLZ,Change in Nonop income other scaled by lagged Rental expense,,,9879.0,diff(v1)/lag(v2),,10
+clz_10547,RAND,CLZ,Change in PPE land and improvements net scaled by lagged Long-term debt,,,10547.0,diff(v1)/lag(v2),,12
+clz_27129,RAND,CLZ,Deferred taxes cash flow to Op income after deprec,,,27129.0,v1/v2,,9
+clz_8810,RAND,CLZ,Change in Liabilities other scaled by lagged Invest & advances other,,,8810.0,diff(v1)/lag(v2),,11
+clz_4921,RAND,CLZ,Change in Debt ex-lease due in 2nd year scaled by lagged PPE (gross),,,4921.0,diff(v1)/lag(v2),,13
+clz_2762,RAND,CLZ,Change in Debt due in 3rd year scaled by lagged Inventories,,,2762.0,diff(v1)/lag(v2),,11
+clz_11482,RAND,CLZ,Change in Pref stock redeemable scaled by lagged Nonop income other,,,11482.0,diff(v1)/lag(v2),,11
+clz_25796,RAND,CLZ,Retained earnings cumulative translation adjustment to Notes payable st,,,25796.0,v1/v2,,9
+clz_608,RAND,CLZ,Change in Payable & liabilities change scaled by lagged Earnings before interest and taxes,,,608.0,diff(v1)/lag(v2),,14
+clz_1798,RAND,CLZ,Change in Capitalized leases due in 5th year scaled by lagged Notes payable st,,,1798.0,diff(v1)/lag(v2),,14
+clz_12687,RAND,CLZ,Change in Stock issuance scaled by lagged Common equity tangible,,,12687.0,diff(v1)/lag(v2),,10
+clz_5023,RAND,CLZ,Change in Debt ex-lease due in 4th year scaled by lagged Depreciation & amort,,,5023.0,diff(v1)/lag(v2),,14
+clz_19145,RAND,CLZ,Debt unamortized debt discount and other to Income tax total,,,19145.0,v1/v2,,10
+clz_24259,RAND,CLZ,PPE in progress to Depreciation depl amort,,,24259.0,v1/v2,,7
+clz_10263,RAND,CLZ,Change in Pretax income domestic scaled by lagged Def taxes + inv tax cred,,,10263.0,diff(v1)/lag(v2),,14
+clz_18096,RAND,CLZ,Current debt changes to Current liabilities,,,18096.0,v1/v2,,6
+clz_7730,RAND,CLZ,Change in Inventories raw materials scaled by lagged Working capital,,,7730.0,diff(v1)/lag(v2),,10
+clz_756,RAND,CLZ,Change in Acquisitions income contribution scaled by lagged Nonop income,,,756.0,diff(v1)/lag(v2),,10
+clz_194,RAND,CLZ,Change in Curr assets other sundry scaled by lagged Rental expense,,,194.0,diff(v1)/lag(v2),,11
+clz_2388,RAND,CLZ,Change in Debt senior convertible scaled by lagged Pref stock,,,2388.0,diff(v1)/lag(v2),,10
+clz_5152,RAND,CLZ,Change in Earnings before interest and taxes scaled by lagged Long-term debt,,,5152.0,diff(v1)/lag(v2),,12
+clz_20656,RAND,CLZ,Financing activities net cash flow to Equity liq value,,,20656.0,v1/v2,,9
+clz_3430,RAND,CLZ,Change in Other long-term debt scaled by lagged Pref stock redemp val,,,3430.0,diff(v1)/lag(v2),,12
+clz_16319,RAND,CLZ,Average short-term borrowing to Sales,,,16319.0,v1/v2,,5
+clz_25240,RAND,CLZ,Pref stock redemp val to Cost of goods sold,,,25240.0,v1/v2,,9
+clz_22351,RAND,CLZ,Investing activities net cash flow to PPE (gross),,,22351.0,v1/v2,,8
+clz_9261,RAND,CLZ,Change in Rental commit min 3rd year scaled by lagged Intangible assets,,,9261.0,diff(v1)/lag(v2),,12
+clz_10752,RAND,CLZ,Change in PPE other net scaled by lagged Income bef extraord,,,10752.0,diff(v1)/lag(v2),,11
+clz_12361,RAND,CLZ,Change in Stockholders’ equity scaled by lagged Equity liq value,,,12361.0,diff(v1)/lag(v2),,10
+clz_10693,RAND,CLZ,Change in PPE natural resources net scaled by lagged Invest tax credit inc acct,,,10693.0,diff(v1)/lag(v2),,14
+clz_25044,RAND,CLZ,Pref stock convertible to Interest expense,,,25044.0,v1/v2,,6
+clz_17494,RAND,CLZ,Long-term debt due in one year to Invest & advances equity,,,17494.0,v1/v2,,11
+clz_23994,RAND,CLZ,Pretax income to Liabilities,,,23994.0,v1/v2,,4
+clz_14665,RAND,CLZ,Change in Excise taxes scaled by lagged Net income,,,14665.0,diff(v1)/lag(v2),,9
+clz_14659,RAND,CLZ,Change in Excise taxes scaled by lagged Invest & advances equity,,,14659.0,diff(v1)/lag(v2),,11
+clz_18895,RAND,CLZ,Depreciation retirements to Assets other,,,18895.0,v1/v2,,5
+clz_28045,RAND,CLZ,Income tax refund to Curr assets other sundry,,,28045.0,v1/v2,,8
+clz_10005,RAND,CLZ,Change in Operating activities net cash flow scaled by lagged Working capital,,,10005.0,diff(v1)/lag(v2),,12
+clz_29189,RAND,CLZ,Rental expense to Current assets other total,,,29189.0,v1/v2,,7
+clz_19272,RAND,CLZ,Preferred dividends in arrears to Long-term debt,,,19272.0,v1/v2,,7
+clz_12953,RAND,CLZ,Change in Treasury stock preferred scaled by lagged Depreciation & amort,,,12953.0,diff(v1)/lag(v2),,11
+clz_25220,RAND,CLZ,Pref stock redeemable to Income tax total,,,25220.0,v1/v2,,7
+clz_88,RAND,CLZ,Change in Current assets other total scaled by lagged Earnings before interest and taxes,,,88.0,diff(v1)/lag(v2),,14
+clz_6640,RAND,CLZ,Change in Uses of funds other scaled by lagged Common equity,,,6640.0,diff(v1)/lag(v2),,11
+clz_1227,RAND,CLZ,Change in Common equity scaled by lagged Income tax deferred,,,1227.0,diff(v1)/lag(v2),,10
+clz_15653,RAND,CLZ,Change in Rental expense scaled by lagged Receivables,,,15653.0,diff(v1)/lag(v2),,8
+clz_18952,RAND,CLZ,Depreciation retirements to Interest expense,,,18952.0,v1/v2,,5
+clz_15739,RAND,CLZ,Accounting changes cumulative effect to Capex PPE sch V,,,15739.0,v1/v2,,9
+clz_6635,RAND,CLZ,Change in Uses of funds other scaled by lagged Assets other sundry,,,6635.0,diff(v1)/lag(v2),,12
+clz_4718,RAND,CLZ,Change in Preferred dividends in arrears scaled by lagged Liabilities,,,4718.0,diff(v1)/lag(v2),,10
+clz_16627,RAND,CLZ,Capitalized leases due in 3rd year to Market equity FYE,,,16627.0,v1/v2,,10
+clz_17150,RAND,CLZ,Convertible debt and stock to Common stock,,,17150.0,v1/v2,,7
+clz_12469,RAND,CLZ,Change in Sale of investments scaled by lagged Sales,,,12469.0,diff(v1)/lag(v2),,9
+clz_18381,RAND,CLZ,Long-term debt reduction to Interest expense,,,18381.0,v1/v2,,6
+clz_2611,RAND,CLZ,Change in Long-term debt due in one year scaled by lagged Equity liq value,,,2611.0,diff(v1)/lag(v2),,14
+clz_11682,RAND,CLZ,Change in Retained earnings scaled by lagged PPE net,,,11682.0,diff(v1)/lag(v2),,9
+clz_24667,RAND,CLZ,PPE beginning balance to Deferred taxes,,,24667.0,v1/v2,,6
+clz_11160,RAND,CLZ,Change in Stock repurchases scaled by lagged Pretax income,,,11160.0,diff(v1)/lag(v2),,9
+clz_10426,RAND,CLZ,Change in PPE buildings net scaled by lagged Gross profit,,,10426.0,diff(v1)/lag(v2),,10
+clz_10020,RAND,CLZ,Change in Order backlog scaled by lagged Common equity,,,10020.0,diff(v1)/lag(v2),,9
+clz_9959,RAND,CLZ,Change in Operating activities net cash flow scaled by lagged Cost of goods sold,,,9959.0,diff(v1)/lag(v2),,14
+clz_15492,RAND,CLZ,Change in Pension retirem expense scaled by lagged Dividends,,,15492.0,diff(v1)/lag(v2),,9
+clz_2071,RAND,CLZ,Change in Common stock equivalents dollar savings scaled by lagged Deferred taxes,,,2071.0,diff(v1)/lag(v2),,12
+clz_21087,RAND,CLZ,Uses of funds other to Receiv current other,,,21087.0,v1/v2,,8
+clz_13715,RAND,CLZ,Change in Income tax deferred scaled by lagged SG&A,,,13715.0,diff(v1)/lag(v2),,9
+clz_5328,RAND,CLZ,Change in Num employees scaled by lagged Pension retirem expense,,,5328.0,diff(v1)/lag(v2),,10
+clz_18169,RAND,CLZ,Long-term debt issuance to Op income after deprec,,,18169.0,v1/v2,,8
+clz_4924,RAND,CLZ,Change in Debt ex-lease due in 2nd year scaled by lagged Pref stock liq value,,,4924.0,diff(v1)/lag(v2),,15
+clz_17342,RAND,CLZ,Debt convertible to Common equity tangible,,,17342.0,v1/v2,,6
+clz_23390,RAND,CLZ,Rental commit min 5-year total to Income bf extraordinary,,,23390.0,v1/v2,,9
+clz_16952,RAND,CLZ,Deferred charges to Common equity tangible,,,16952.0,v1/v2,,6
+clz_16718,RAND,CLZ,Capitalized leases due in 4th year to SG&A,,,16718.0,v1/v2,,8
+clz_2575,RAND,CLZ,Change in Debt debentures scaled by lagged Net income,,,2575.0,diff(v1)/lag(v2),,9
+clz_20016,RAND,CLZ,Equity in net loss earnings to Dividends pref,,,20016.0,v1/v2,,8
+clz_16129,RAND,CLZ,Acquisitions to Rental expense,,,16129.0,v1/v2,,4
+clz_6532,RAND,CLZ,Change in Sources of funds other scaled by lagged Inventories,,,6532.0,diff(v1)/lag(v2),,10
+clz_8520,RAND,CLZ,Change in Current liabilities other sundry scaled by lagged Assets other sundry,,,8520.0,diff(v1)/lag(v2),,12
+clz_10899,RAND,CLZ,Change in PPE beginning balance scaled by lagged Op income after deprec,,,10899.0,diff(v1)/lag(v2),,12
+clz_18428,RAND,CLZ,Debt mortgages & other secured to Income bef extraord,,,18428.0,v1/v2,,9
+clz_16426,RAND,CLZ,Cash to Pretax income,,,16426.0,v1/v2,,4
+clz_9224,RAND,CLZ,Change in Rental commit min 2nd year scaled by lagged Income tax total,,,9224.0,diff(v1)/lag(v2),,13
+clz_8370,RAND,CLZ,Change in Short-term investments scaled by lagged Pref stock redemp val,,,8370.0,diff(v1)/lag(v2),,11
+clz_4027,RAND,CLZ,Change in Depreciation depl amort scaled by lagged Operating expenses,,,4027.0,diff(v1)/lag(v2),,10
+clz_8718,RAND,CLZ,Change in LIFO reserve scaled by lagged Capital expenditure,,,8718.0,diff(v1)/lag(v2),,9
+clz_12626,RAND,CLZ,Change in Sale of PPE scaled by lagged Debt in current liab,,,12626.0,diff(v1)/lag(v2),,12
+clz_1632,RAND,CLZ,Change in Capitalized leases due in 3rd year scaled by lagged Cap surplus reserve,,,1632.0,diff(v1)/lag(v2),,14
+clz_8808,RAND,CLZ,Change in Liabilities other scaled by lagged Invest tax credit inc acct,,,8808.0,diff(v1)/lag(v2),,12
+clz_25926,RAND,CLZ,Retained earnings unadj to Notes payable st,,,25926.0,v1/v2,,7
+clz_16925,RAND,CLZ,Common stock equivalents dollar savings to Pref stock redemp val,,,16925.0,v1/v2,,10
+clz_23878,RAND,CLZ,Order backlog to Invested capital,,,23878.0,v1/v2,,5
+clz_17410,RAND,CLZ,Debt debentures to Common stock,,,17410.0,v1/v2,,5
+clz_17605,RAND,CLZ,Debt due in 3rd year to Common stock,,,17605.0,v1/v2,,8
+clz_10421,RAND,CLZ,Change in PPE buildings net scaled by lagged Dividends pref,,,10421.0,diff(v1)/lag(v2),,10
+clz_5085,RAND,CLZ,Change in Debt ex-lease due in 5th year scaled by lagged Common stock,,,5085.0,diff(v1)/lag(v2),,13
+clz_7512,RAND,CLZ,Change in Inventory decrease scaled by lagged Liabilities other,,,7512.0,diff(v1)/lag(v2),,9
+clz_5936,RAND,CLZ,Change in PPE leases scaled by lagged Dividends pref,,,5936.0,diff(v1)/lag(v2),,9
+clz_18856,RAND,CLZ,Depreciation other changes to Invested capital,,,18856.0,v1/v2,,6
+clz_17247,RAND,CLZ,Debt senior convertible to PPE net,,,17247.0,v1/v2,,6
+clz_1153,RAND,CLZ,Change in Capex PPE sch V scaled by lagged Pref stock,,,1153.0,diff(v1)/lag(v2),,11
+clz_27479,RAND,CLZ,Income tax federal to Dividends pref,,,27479.0,v1/v2,,6
+clz_13689,RAND,CLZ,Change in Income tax deferred scaled by lagged Market equity FYE,,,13689.0,diff(v1)/lag(v2),,11
+clz_16380,RAND,CLZ,Common equity tangible to Common equity,,,16380.0,v1/v2,,6
+clz_8760,RAND,CLZ,Change in LIFO reserve scaled by lagged Pref stock redemp val,,,8760.0,diff(v1)/lag(v2),,11
+clz_11476,RAND,CLZ,Change in Pref stock redeemable scaled by lagged Current liabilities,,,11476.0,diff(v1)/lag(v2),,10
+clz_2864,RAND,CLZ,Change in Debt due in 5th year scaled by lagged Assets other,,,2864.0,diff(v1)/lag(v2),,12
+clz_10215,RAND,CLZ,Change in Pretax income domestic scaled by lagged Common equity,,,10215.0,diff(v1)/lag(v2),,10
+clz_9121,RAND,CLZ,Change in Rental commit min 1st year scaled by lagged Dividends pref,,,9121.0,diff(v1)/lag(v2),,12
+clz_20099,RAND,CLZ,Exchange rate effect to Market equity FYE,,,20099.0,v1/v2,,7
+clz_2598,RAND,CLZ,Change in Debt debentures scaled by lagged Pension retirem expense,,,2598.0,diff(v1)/lag(v2),,10
+clz_15769,RAND,CLZ,Accounting changes cumulative effect to Market equity FYE,,,15769.0,v1/v2,,8
+clz_28599,RAND,CLZ,Advertising expense to Pref stock liq value,,,28599.0,v1/v2,,7
+clz_11441,RAND,CLZ,Change in Pref stock redeemable scaled by lagged Current assets other total,,,11441.0,diff(v1)/lag(v2),,12
+clz_2337,RAND,CLZ,Change in Convertible debt and stock scaled by lagged Operating expenses,,,2337.0,diff(v1)/lag(v2),,11
+clz_26126,RAND,CLZ,Special items to Assets,,,26126.0,v1/v2,,4
+clz_7828,RAND,CLZ,Change in Inventories work in progress scaled by lagged IB adjusted for common stock equivalents,,,7828.0,diff(v1)/lag(v2),,15
+clz_15911,RAND,CLZ,Assets and liabilities other net change to Pretax income,,,15911.0,v1/v2,,9
+clz_18765,RAND,CLZ,Deprec end bal (Sch VI) to Assets other,,,18765.0,v1/v2,,8
+clz_24077,RAND,CLZ,Pretax income foreign to Common equity tangible,,,24077.0,v1/v2,,7
+clz_7964,RAND,CLZ,Change in Invest tax credit inc acct scaled by lagged Invest & advances equity,,,7964.0,diff(v1)/lag(v2),,14
+clz_16829,RAND,CLZ,Common stock-carrying value to Depreciation depl amort,,,16829.0,v1/v2,,7
+clz_8792,RAND,CLZ,Change in Liabilities other scaled by lagged Long-term debt,,,8792.0,diff(v1)/lag(v2),,9
+clz_22540,RAND,CLZ,Current liabilities other total to Net income,,,22540.0,v1/v2,,7
+clz_25476,RAND,CLZ,Retained earnings other adjustments to Dividends pref,,,25476.0,v1/v2,,7
+clz_3656,RAND,CLZ,Change in Debt mortgages & other secured scaled by lagged Debt in current liab,,,3656.0,diff(v1)/lag(v2),,14
+clz_24182,RAND,CLZ,PPE buildings net to Cap surplus reserve,,,24182.0,v1/v2,,7
+clz_18742,RAND,CLZ,Depreciation (CF acct) to PPE (gross),,,18742.0,v1/v2,,6
+clz_12822,RAND,CLZ,Change in Treasury stock (all capital) scaled by lagged Long-term debt,,,12822.0,diff(v1)/lag(v2),,11
+clz_26315,RAND,CLZ,Sale of PPE to SG&A,,,26315.0,v1/v2,,5
+clz_10756,RAND,CLZ,Change in PPE other net scaled by lagged Intangible assets,,,10756.0,diff(v1)/lag(v2),,10
+clz_5320,RAND,CLZ,Change in Num employees scaled by lagged Stockholders’ equity,,,5320.0,diff(v1)/lag(v2),,9
+clz_14977,RAND,CLZ,Change in Advertising expense scaled by lagged Income bef extraord,,,14977.0,diff(v1)/lag(v2),,10
+clz_28118,RAND,CLZ,Income tax state to Common equity,,,28118.0,v1/v2,,6
+clz_20486,RAND,CLZ,PPE other to Current liabilities,,,20486.0,v1/v2,,5
+clz_16526,RAND,CLZ,Capitalized leases due in 2nd year to Current assets,,,16526.0,v1/v2,,9
+clz_4087,RAND,CLZ,Change in Depreciation (CF acct) scaled by lagged Income tax deferred,,,4087.0,diff(v1)/lag(v2),,11
+clz_19072,RAND,CLZ,Debt-subordinated to Retained earnings,,,19072.0,v1/v2,,4
+clz_6151,RAND,CLZ,Change in PPE and land improvements scaled by lagged Nonop income,,,6151.0,diff(v1)/lag(v2),,11
+clz_10363,RAND,CLZ,Change in PPE (gross) scaled by lagged IB adjusted for common stock equivalents,,,10363.0,diff(v1)/lag(v2),,13
+clz_25839,RAND,CLZ,Receivables trade to Dividends pref,,,25839.0,v1/v2,,5
+clz_18725,RAND,CLZ,Depreciation (CF acct) to Income bf extraordinary,,,18725.0,v1/v2,,7
+clz_16154,RAND,CLZ,Acquisitions income contribution to EBITDA,,,16154.0,v1/v2,,5
+clz_24040,RAND,CLZ,Pretax income domestic to Net income,,,24040.0,v1/v2,,6
+clz_11763,RAND,CLZ,Change in Retained earnings restatement scaled by lagged Pension retirem expense,,,11763.0,diff(v1)/lag(v2),,11
+clz_16089,RAND,CLZ,Acquisitions to EBITDA,,,16089.0,v1/v2,,3
+clz_11300,RAND,CLZ,Change in Pref stock convertible scaled by lagged Stockholders’ equity,,,11300.0,diff(v1)/lag(v2),,10
+clz_2715,RAND,CLZ,Change in Debt due in 2nd year scaled by lagged Pref stock redemp val,,,2715.0,diff(v1)/lag(v2),,14
+clz_25727,RAND,CLZ,Receivables to Gross profit,,,25727.0,v1/v2,,4
+clz_3221,RAND,CLZ,Change in Debt in current liab scaled by lagged Current liabilities,,,3221.0,diff(v1)/lag(v2),,11
+clz_8955,RAND,CLZ,Change in Market equity FYE scaled by lagged Pref stock redemp val,,,8955.0,diff(v1)/lag(v2),,12
+clz_4984,RAND,CLZ,Change in Debt ex-lease due in 3rd year scaled by lagged Op income after deprec,,,4984.0,diff(v1)/lag(v2),,15
+clz_13793,RAND,CLZ,Change in Deferred taxes state scaled by lagged Cash & ST investments,,,13793.0,diff(v1)/lag(v2),,12
+clz_20909,RAND,CLZ,Sources of funds other to Assets other,,,20909.0,v1/v2,,7
+clz_15496,RAND,CLZ,Change in Pension retirem expense scaled by lagged Gross profit,,,15496.0,diff(v1)/lag(v2),,10
+clz_14277,RAND,CLZ,Change in Income taxes other scaled by lagged Nonop income other,,,14277.0,diff(v1)/lag(v2),,11
+clz_13041,RAND,CLZ,Change in Income taxes accrued change scaled by lagged Nonop income,,,13041.0,diff(v1)/lag(v2),,11
+clz_21338,RAND,CLZ,Income before extraordinary items cf to Invested capital,,,21338.0,v1/v2,,8
+clz_13024,RAND,CLZ,Change in Income taxes accrued change scaled by lagged EBITDA,,,13024.0,diff(v1)/lag(v2),,10
+clz_13506,RAND,CLZ,Change in Deferred taxes cash flow scaled by lagged Retained earnings,,,13506.0,diff(v1)/lag(v2),,11
+clz_24422,RAND,CLZ,PPE machinery to Receiv current other,,,24422.0,v1/v2,,6
+clz_626,RAND,CLZ,Change in Payable & liabilities change scaled by lagged Nonop income,,,626.0,diff(v1)/lag(v2),,11
+clz_11051,RAND,CLZ,Change in PPE retirements scaled by lagged Current assets other total,,,11051.0,diff(v1)/lag(v2),,11
+clz_28005,RAND,CLZ,Income taxes paid to Income bef extraord,,,28005.0,v1/v2,,7
+clz_24798,RAND,CLZ,PPE other changes to Income tax deferred,,,24798.0,v1/v2,,7
+clz_11238,RAND,CLZ,Change in Pref stock scaled by lagged Def taxes + inv tax cred,,,11238.0,diff(v1)/lag(v2),,13
+clz_25831,RAND,CLZ,Receivables trade to Cash & ST investments,,,25831.0,v1/v2,,7
+clz_8678,RAND,CLZ,Change in Current liabilities scaled by lagged Invest tax credit inc acct,,,8678.0,diff(v1)/lag(v2),,12
+clz_3668,RAND,CLZ,Change in Debt mortgages & other secured scaled by lagged IB adjusted for common stock equivalents,,,3668.0,diff(v1)/lag(v2),,16
+clz_9126,RAND,CLZ,Change in Rental commit min 1st year scaled by lagged Gross profit,,,9126.0,diff(v1)/lag(v2),,12
+clz_27367,RAND,CLZ,Def taxes + inv tax cred to Intangible assets,,,27367.0,v1/v2,,9
+clz_21200,RAND,CLZ,Goodwill to Invest & advances other,,,21200.0,v1/v2,,6
+clz_12061,SMOKE,CLZ,Change in Receivables scaled by lagged Current liabilities,,,12061.0,diff(v1)/lag(v2),,8
+clz_19264,SMOKE,CLZ,Preferred dividends in arrears to Capex PPE sch V,,,19264.0,v1/v2,,9
+clz_22937,SMOKE,CLZ,Minority interest to Intangible assets,,,22937.0,v1/v2,,5
+clz_4944,SMOKE,CLZ,Change in Debt ex-lease due in 3rd year scaled by lagged Assets other,,,4944.0,diff(v1)/lag(v2),,13
+clz_520,SMOKE,CLZ,Change in Assets other sundry scaled by lagged SG&A,,,520.0,diff(v1)/lag(v2),,9
+clz_8095,SMOKE,CLZ,Change in Invest & advances equity scaled by lagged Invest & advances other,,,8095.0,diff(v1)/lag(v2),,13
+clz_3657,SMOKE,CLZ,Change in Debt mortgages & other secured scaled by lagged Long-term debt,,,3657.0,diff(v1)/lag(v2),,12
+clz_8822,SMOKE,CLZ,Change in Liabilities other scaled by lagged PPE net,,,8822.0,diff(v1)/lag(v2),,9
+clz_10788,SMOKE,CLZ,Change in PPE other net scaled by lagged Pension retirem expense,,,10788.0,diff(v1)/lag(v2),,11
+clz_24266,SMOKE,CLZ,PPE in progress to Gross profit,,,24266.0,v1/v2,,6
+clz_25458,REL,CLZ,Retained earnings other adjustments to Current assets,,,25458.0,v1/v2,,7
+clz_21861,REL,CLZ,Inventories raw materials to Equity liq value,,,21861.0,v1/v2,,7
+clz_573,REL,CLZ,Change in Accounts payable trade scaled by lagged Receivables,,,573.0,diff(v1)/lag(v2),,9
+clz_11856,REL,CLZ,Change in Accounts receivable decrease (increase) scaled by lagged Gross profit,,,11856.0,diff(v1)/lag(v2),,11
+clz_9154,REL,CLZ,Change in Rental commit min 1st year scaled by lagged Sales,,,9154.0,diff(v1)/lag(v2),,11
+clz_2832,REL,CLZ,Change in Debt due in 4th year scaled by lagged Liabilities other,,,2832.0,diff(v1)/lag(v2),,12
+clz_15584,REL,CLZ,Change in Research and development expense scaled by lagged Pref stock liq value,,,15584.0,diff(v1)/lag(v2),,13
+clz_18947,REL,CLZ,Depreciation retirements to Deferred taxes,,,18947.0,v1/v2,,5
+clz_17062,REL,CLZ,Debt capitalized lease obligations to Income tax deferred,,,17062.0,v1/v2,,8
+clz_29069,REL,CLZ,Pension retirem expense to Capital expenditure,,,29069.0,v1/v2,,6
+clz_28264,REL,CLZ,Excise taxes to Invest tax credit inc acct,,,28264.0,v1/v2,,8
+clz_19283,REL,CLZ,Preferred dividends in arrears to IB adjusted for common stock equivalents,,,19283.0,v1/v2,,11
+clz_20970,REL,CLZ,Sources of funds other to SG&A,,,20970.0,v1/v2,,6
+clz_2452,REL,CLZ,Change in Debt subordinated convertible scaled by lagged PPE net,,,2452.0,diff(v1)/lag(v2),,10
+clz_10298,REL,CLZ,Change in Pretax income foreign scaled by lagged IB adjusted for common stock equivalents,,,10298.0,diff(v1)/lag(v2),,14
+clz_16882,REL,CLZ,Common stock equivalents dollar savings to Cap surplus reserve,,,16882.0,v1/v2,,9
+clz_18909,REL,CLZ,Depreciation retirements to Depreciation & amort,,,18909.0,v1/v2,,6
+clz_23359,REL,CLZ,Rental commit min 5th year to Pension retirem expense,,,23359.0,v1/v2,,9
+clz_9081,REL,CLZ,Change in Minority interest (income account) scaled by lagged PPE (gross),,,9081.0,diff(v1)/lag(v2),,11
+clz_21784,REL,CLZ,Inventories finished goods to Rental expense,,,21784.0,v1/v2,,6
+clz_11499,REL,CLZ,Change in Pref stock redeemable scaled by lagged Income tax total,,,11499.0,diff(v1)/lag(v2),,11
+clz_9667,REL,CLZ,Change in Net income adjusted for common stock equiv. scaled by lagged PPE net,,,9667.0,diff(v1)/lag(v2),,14
+clz_8531,REL,CLZ,Change in Current liabilities other sundry scaled by lagged Debt in current liab,,,8531.0,diff(v1)/lag(v2),,13
+clz_24523,REL,CLZ,PPE other net to Earnings before interest and taxes,,,24523.0,v1/v2,,9
+clz_23135,REL,CLZ,Rental commit min 2nd year to Invest & advances equity,,,23135.0,v1/v2,,10
+clz_21716,REL,CLZ,Inventory decrease to Interest expense,,,21716.0,v1/v2,,5
+clz_10277,REL,CLZ,Change in Pretax income foreign scaled by lagged Cap surplus reserve,,,10277.0,diff(v1)/lag(v2),,11
+clz_427,REL,CLZ,Change in Assets and liabilities other net change scaled by lagged Liabilities other,,,427.0,diff(v1)/lag(v2),,13
+clz_8054,REL,CLZ,Change in Investing activities other scaled by lagged Income tax total,,,8054.0,diff(v1)/lag(v2),,11
+clz_1345,REL,CLZ,Change in Common equity tangible scaled by lagged Pretax income,,,1345.0,diff(v1)/lag(v2),,10
+clz_20088,REL,CLZ,Exchange rate effect to IB adjusted for common stock equivalents,,,20088.0,v1/v2,,10
+clz_8269,REL,CLZ,Change in Investing activities net cash flow scaled by lagged Cost of goods sold,,,8269.0,diff(v1)/lag(v2),,14
+clz_20185,REL,CLZ,PPE buildings to Working capital,,,20185.0,v1/v2,,5
+clz_6572,REL,CLZ,Change in Sources of funds total scaled by lagged Cap surplus reserve,,,6572.0,diff(v1)/lag(v2),,12
+clz_13513,REL,CLZ,Change in Deferred taxes cash flow scaled by lagged Def taxes + inv tax cred,,,13513.0,diff(v1)/lag(v2),,15
+clz_4281,REL,CLZ,Change in Depreciation retirements scaled by lagged Deferred taxes,,,4281.0,diff(v1)/lag(v2),,9
+clz_3783,REL,CLZ,Change in Income  from discontinued operations scaled by lagged Cash & ST investments,,,3783.0,diff(v1)/lag(v2),,13
+clz_407,REL,CLZ,Change in Assets and liabilities other net change scaled by lagged Long-term debt,,,407.0,diff(v1)/lag(v2),,13
+clz_18830,REL,CLZ,Depreciation other changes to Assets other,,,18830.0,v1/v2,,6
+clz_9917,REL,CLZ,Change in Notes payable st scaled by lagged Liabilities other,,,9917.0,diff(v1)/lag(v2),,10
+clz_24452,REL,CLZ,PPE natural resources net to Long-term debt,,,24452.0,v1/v2,,7
+clz_19540,REL,CLZ,Debt ex-lease due in 4th year to Assets other,,,19540.0,v1/v2,,9
+clz_29085,REL,CLZ,Pension retirem expense to EBITDA,,,29085.0,v1/v2,,5
+clz_1003,REL,CLZ,Change in Cap surplus reserve scaled by lagged IB adjusted for common stock equivalents,,,1003.0,diff(v1)/lag(v2),,14
+clz_6753,REL,CLZ,Change in Uses of funds total scaled by lagged Def taxes + inv tax cred,,,6753.0,diff(v1)/lag(v2),,15
+clz_29167,REL,CLZ,Research and development expense to Op income after deprec,,,29167.0,v1/v2,,9
+clz_26547,REL,CLZ,Treasury stock common to Liabilities other,,,26547.0,v1/v2,,6
+clz_20526,REL,CLZ,PPE and land improvements to Equity liq value,,,20526.0,v1/v2,,8
+clz_18354,REL,CLZ,Long-term debt reduction to Invest & advances equity,,,18354.0,v1/v2,,8
+clz_18450,REL,CLZ,Debt mortgages & other secured to Pref stock liq value,,,18450.0,v1/v2,,10
+clz_27350,REL,CLZ,Def taxes + inv tax cred to Cost of goods sold,,,27350.0,v1/v2,,11
+clz_21559,REL,CLZ,Interest capitalized to Invest & advances equity,,,21559.0,v1/v2,,7
+clz_13226,REL,CLZ,Change in Deferred taxes scaled by lagged Intangible assets,,,13226.0,diff(v1)/lag(v2),,9
+clz_9371,REL,CLZ,Change in Rental commit min 5th year scaled by lagged Equity liq value,,,9371.0,diff(v1)/lag(v2),,13
+clz_18415,REL,CLZ,Debt mortgages & other secured to Cost of goods sold,,,18415.0,v1/v2,,10
+clz_6749,REL,CLZ,Change in Uses of funds total scaled by lagged Sales,,,6749.0,diff(v1)/lag(v2),,10
+clz_26198,REL,CLZ,Sale of property to Cash & ST investments,,,26198.0,v1/v2,,8
+clz_24198,REL,CLZ,PPE buildings net to Earnings before interest and taxes,,,24198.0,v1/v2,,9
+clz_9687,REL,CLZ,Change in Net income effect capitalized interest scaled by lagged Curr assets other sundry,,,9687.0,diff(v1)/lag(v2),,14
+clz_14265,REL,CLZ,Change in Income taxes other scaled by lagged Invested capital,,,14265.0,diff(v1)/lag(v2),,10
+clz_14303,REL,CLZ,Change in Income tax payable scaled by lagged Current assets,,,14303.0,diff(v1)/lag(v2),,10
+clz_20682,REL,CLZ,Financing activities net cash flow to Liabilities other,,,20682.0,v1/v2,,8
+clz_22263,REL,CLZ,Increase in investments to Earnings before interest and taxes,,,22263.0,v1/v2,,9
+clz_12856,REL,CLZ,Change in Treasury stock (all capital) scaled by lagged Retained earnings,,,12856.0,diff(v1)/lag(v2),,11
+clz_20484,REL,CLZ,PPE other to Invest & advances equity,,,20484.0,v1/v2,,7
+clz_249,REL,CLZ,Change in Current assets scaled by lagged Sales,,,249.0,diff(v1)/lag(v2),,8
+clz_28891,REL,CLZ,Interest expense to Debt in current liab,,,28891.0,v1/v2,,7
+clz_4677,REL,CLZ,Change in Dividends pref scaled by lagged Operating expenses,,,4677.0,diff(v1)/lag(v2),,9
+clz_18162,REL,CLZ,Long-term debt issuance to Liabilities other,,,18162.0,v1/v2,,6
+clz_7506,REL,CLZ,Change in Inventory decrease scaled by lagged Intangible assets,,,7506.0,diff(v1)/lag(v2),,9
+clz_2601,REL,CLZ,Change in Long-term debt due in one year scaled by lagged Current assets other total,,,2601.0,diff(v1)/lag(v2),,15
+clz_14804,REL,CLZ,Change in Working capital change other change scaled by lagged Pref stock liq value,,,14804.0,diff(v1)/lag(v2),,14
+clz_368,REL,CLZ,Change in Assets other scaled by lagged Notes payable st,,,368.0,diff(v1)/lag(v2),,10
+clz_13898,REL,CLZ,Change in Income tax federal scaled by lagged Receivables,,,13898.0,diff(v1)/lag(v2),,9
+clz_20073,REL,CLZ,Exchange rate effect to Cash & ST investments,,,20073.0,v1/v2,,8
+clz_7690,REL,CLZ,Change in Inventories raw materials scaled by lagged Dividends common,,,7690.0,diff(v1)/lag(v2),,10
+clz_12281,REL,CLZ,Change in Retained earnings unadj scaled by lagged Interest expense,,,12281.0,diff(v1)/lag(v2),,10
+clz_15165,REL,CLZ,Change in Extra. items and discontinued operations scaled by lagged Dividends common,,,15165.0,diff(v1)/lag(v2),,12
+clz_20627,REL,CLZ,Financing activities other to PPE net,,,20627.0,v1/v2,,6
+clz_9564,REL,CLZ,Change in Net income scaled by lagged Capex PPE sch V,,,9564.0,diff(v1)/lag(v2),,11
+clz_23221,REL,CLZ,Rental commit min 3rd year to Stockholders’ equity,,,23221.0,v1/v2,,8
+clz_12609,REL,CLZ,Change in Sale of property scaled by lagged Rental expense,,,12609.0,diff(v1)/lag(v2),,10
+clz_27161,REL,CLZ,Deferred taxes federal to Equity liq value,,,27161.0,v1/v2,,7
+clz_22295,REL,CLZ,Increase in investments to Stockholders’ equity,,,22295.0,v1/v2,,6
+clz_24985,REL,CLZ,Pref stock convertible to Curr assets other sundry,,,24985.0,v1/v2,,8
+clz_10513,REL,CLZ,Change in PPE in progress scaled by lagged Pref stock,,,10513.0,diff(v1)/lag(v2),,10
+clz_8967,REL,CLZ,Change in Market equity FYE scaled by lagged Operating expenses,,,8967.0,diff(v1)/lag(v2),,10
+clz_28983,REL,CLZ,Operating expenses to Pref stock,,,28983.0,v1/v2,,5
+clz_22725,REL,CLZ,Current liabilities to Invested capital,,,22725.0,v1/v2,,5
+clz_2008,REL,CLZ,Change in Common stock-carrying value scaled by lagged Def taxes + inv tax cred,,,2008.0,diff(v1)/lag(v2),,14
+clz_2844,REL,CLZ,Change in Debt due in 4th year scaled by lagged Pref stock liq value,,,2844.0,diff(v1)/lag(v2),,14
+clz_24922,REL,CLZ,Stock repurchases to Retained earnings,,,24922.0,v1/v2,,5
+clz_28555,REL,CLZ,Advertising expense to Assets other sundry,,,28555.0,v1/v2,,6
+clz_18148,REL,CLZ,Long-term debt issuance to Earnings before interest and taxes,,,18148.0,v1/v2,,9
+clz_11423,REL,CLZ,Change in Pref stock nonredeemable scaled by lagged Pref stock,,,11423.0,diff(v1)/lag(v2),,10
+clz_9396,REL,CLZ,Change in Rental commit min 5th year scaled by lagged Current liabilities,,,9396.0,diff(v1)/lag(v2),,12
+clz_8874,REL,CLZ,Change in Liabilities scaled by lagged Invest & advances equity,,,8874.0,diff(v1)/lag(v2),,10
+clz_29077,REL,CLZ,Pension retirem expense to Debt in current liab,,,29077.0,v1/v2,,8
+clz_27095,REL,CLZ,Deferred taxes cash flow to Common equity,,,27095.0,v1/v2,,7
+clz_16720,REL,CLZ,Capitalized leases due in 5th year to Curr assets other sundry,,,16720.0,v1/v2,,11
