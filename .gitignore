@@ -4,7 +4,9 @@ data/raw/*.zip
 data/raw/chrono-gpt-*/
 models/
 code/external/*/
+# paper PDFs are kept in Unterordner_literatur/ (private repo); other PDFs stay out
 *.pdf
+!Unterordner_literatur/*.pdf
 *.bin
 *.safetensors
 

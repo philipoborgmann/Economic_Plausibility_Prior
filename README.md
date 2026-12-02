@@ -11,7 +11,8 @@ Data and model sources: `DATA_SOURCES.md` (state of 29 Nov 2026).
 | `code/*.py` – Gate 0 / Gate 1 pipeline | CLZ strategy returns (`data/raw/clz_drive/`, ~1.2 GB) |
 | `data/gate1/` – items, mapping draft, CLZ texts | ChronoGPT checkpoints (`data/raw/chrono-gpt-*`, 2 × 7.4 GB) |
 | `data/raw/osap/`, `data/raw/flex-mining_DataInput/` – small public inputs with `SOURCE.txt` | Third-party code (`code/external/*`, pinned in `code/external/SOURCES.txt`) |
-| `out/` – Gate-0 report, in-sample stats, signal labels, smoke and null-test results | Paper PDFs (`Unterordner_literatur/` holds links and notes only) |
+| `out/` – Gate-0 report, in-sample stats, signal labels, smoke and null-test results | |
+| `Unterordner_literatur/` – links, notes, bibliography, and PDFs of CLZ v7, Chen–Dim v3, He et al. (ChronoGPT, Instruct), Kelly et al. v3, Novy-Marx–Velikov (SSRN 5060022) | |
 
 ## Setup on Linux
 
